@@ -1,0 +1,12 @@
+{
+    "private": true,
+    "workspaces": {
+        "packages": [
+            "modules/vs-gtd-record-form",
+            "modules/vs-gtd-contacto-ejecutivo",
+            "modules/vs-gtd-cotizador",
+            "modules/vs-gtd-consulta-imei",
+            "themes/gtd-2.0-theme"
+        ]
+    }
+}

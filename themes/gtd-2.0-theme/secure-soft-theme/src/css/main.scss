@@ -1,0 +1,224 @@
+#wrapper {
+    @import "normal";
+    @import "custom";
+    @import "general";
+    @import "componentes-basicos";
+    @import "home";
+    @import "menu";
+    @import "mega-menu";
+    @import "footer";
+    @import "accordion";
+    @import "modal";
+    @import "forms";
+    @import "sidebar";
+    @import "clases-custom";
+    @import "tabs";
+    @import "media-query";
+}
+
+#wrapper {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+
+/*
+
+  FLOATING BUTTONS
+
+*/
+
+.dropdown-menu {
+    z-index: 10000;
+}
+
+.boton-contactanos-mobile {
+    display: none;
+}
+
+.taglib-text.hide-accessible {
+    display: none;
+}
+
+.has-edit-mode-menu {
+    #wrapper {
+        header {
+            &.portlet-topper {
+                display: block;
+            }
+            menu {
+                .dropdown.portlet-options {
+                    top: -40px;
+                }
+            }
+        }
+    }
+}
+
+.has-control-menu {
+    #wrapper {
+        .barra_navegacion {
+            #navigation {
+                ul {
+                    li {
+                        ul {
+                            top: 168px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.page-editor__sidebar {
+    top: 119px;
+}
+
+
+/* mostrar modal categorias */
+
+.modal-dialog.dialog-iframe-modal {
+    display: block;
+}
+
+@import "sticky";
+@import "fondos-paginas";
+@import "general-mobile";
+@import "componentes-basicos-tablet";
+@import "componentes-basicos-mobile";
+@import "pager-por-segmentos";
+@import "shame";
+
+/* modificacion titulo articulos-noticias */
+
+/*Correccion modal  mobile porque todas las*/
+body.mobile #wrapper {
+    .modal.show {
+        .modal-dialog {
+            max-width: initial;
+        }
+    }
+}
+
+/* MODAL COOKIES */
+#cookieModal {
+    display: flex;
+    align-items: end;
+}
+.modal_new {
+    display: none;
+    /* Ocultar el modal por defecto */
+    position: fixed;
+    z-index: 9999999999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fondo oscuro con transparencia */
+}
+
+#cookieModal .modal-content {
+    background-color: #fff;
+    padding: 3rem 1rem 1rem 1rem;
+    border: 1px solid #888;
+    width: 100vw;
+    text-align: center;
+    bottom: 0;
+    position: relative;
+}
+.modal-content .close-button {
+    position: absolute;
+    top: 0;
+    right: 0rem;
+    background: gray;
+    padding: .5rem 1rem;
+    color: white;
+    border-radius: 0 0 0 10px;
+    cursor: pointer;
+}
+.modal-content .close-button:hover {
+    background: #214070;
+    color: white;
+
+}
+.botones-modal {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.botones-modal .boton-terciario {
+    width: 14rem !important;
+}
+
+.boton-modal .boton-terciario__pos {
+    color: #375d9d !important;
+}
+
+.boton-modal:hover .boton-terciario__pos {
+    color: white !important;
+}
+
+.botones-modal .boton-flecha {
+    position: relative;
+}
+
+.boton-modal .icono-flecha-derecha {
+    border-top: solid 2px #375d9d !important;
+    border-right: solid 2px #375d9d!important;
+    width: 8px;
+    height: 8px;
+    transform: rotate(45deg);
+    position: absolute;
+    right: 2rem;
+    top: -1.5rem;
+}
+
+.botones-modal .boton-modal:hover .boton-flecha .icono-flecha-derecha {
+    border-top: solid 2px white !important;
+    border-right: solid 2px white !important;
+}
+
+.modal-information__text {
+    overflow-y: scroll;
+    padding: 1rem;
+}
+
+#policiesModal .modal-content {
+    width: 75vw;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    border-radius: 20px;
+    align-self: center;
+    padding: 3rem 1rem 1rem 1rem;
+    margin: auto;
+    height: 71vh;
+}
+
+@media screen and (max-width:900px) {
+    .botones-modal {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    .modal-information__text {
+        overflow-x: hidden;
+        padding: 1rem;
+    }
+      #policiesModal .modal-content {
+        width: 90vw;
+    }
+}
+
+
+/* FIN MODAL COOKIES */
+
+
+body.mobile {
+    margin-top: 67px;
+}

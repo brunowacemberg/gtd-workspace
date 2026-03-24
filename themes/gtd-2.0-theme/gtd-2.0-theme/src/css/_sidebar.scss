@@ -1,0 +1,9 @@
+.sidebar_derecha {
+    padding: 16px 0;
+    &:first-child {
+        margin-top: 2em;
+    }
+    &:last-child {
+        margin-bottom: 30px;
+    }
+}

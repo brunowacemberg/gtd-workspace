@@ -1,0 +1,469 @@
+.only-mobile{
+    display: none;
+}
+
+.only-desktop {
+    display: none;
+}
+
+@media only screen
+  and (min-device-width: 375px)
+  and (max-device-width: 812px)
+  and (orientation: portrait) {
+    .only-mobile{
+        display: flex;
+    }
+}
+
+@media only screen
+  and (min-device-width: 813px) {
+    .only-desktop{
+        display: block;
+    }
+}
+
+
+/* ----------- Nexus 7 ----------- */
+
+/* Portrait and Landscape */
+@media screen
+  and (device-width: 601px)
+  and (device-height: 906px)
+  and (-webkit-min-device-pixel-ratio: 1.331)
+  and (-webkit-max-device-pixel-ratio: 1.332) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Portrait */
+@media screen
+  and (device-width: 601px)
+  and (device-height: 906px)
+  and (-webkit-min-device-pixel-ratio: 1.331)
+  and (-webkit-max-device-pixel-ratio: 1.332)
+  and (orientation: portrait) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Landscape */
+@media screen
+  and (device-width: 601px)
+  and (device-height: 906px)
+  and (-webkit-min-device-pixel-ratio: 1.331)
+  and (-webkit-max-device-pixel-ratio: 1.332)
+  and (orientation: landscape) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+
+/* ----------- Kindle Fire HD 7" ----------- */
+
+/* Portrait and Landscape */
+@media only screen
+  and (min-device-width: 800px)
+  and (max-device-width: 1280px)
+  and (-webkit-min-device-pixel-ratio: 1.5) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Portrait */
+@media only screen
+  and (min-device-width: 800px)
+  and (max-device-width: 1280px)
+  and (-webkit-min-device-pixel-ratio: 1.5)
+  and (orientation: portrait) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Landscape */
+@media only screen
+  and (min-device-width: 800px)
+  and (max-device-width: 1280px)
+  and (-webkit-min-device-pixel-ratio: 1.5)
+  and (orientation: landscape) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* ----------- Kindle Fire HD 8.9" ----------- */
+
+/* Portrait and Landscape */
+@media only screen
+  and (min-device-width: 1200px)
+  and (max-device-width: 1350px)
+  and (-webkit-min-device-pixel-ratio: 1.5) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Portrait */
+@media only screen
+  and (min-device-width: 1200px)
+  and (max-device-width: 1350px)
+  and (-webkit-min-device-pixel-ratio: 1.5)
+  and (orientation: portrait) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+
+/* Landscape */
+@media only screen
+  and (min-device-width: 1200px)
+  and (max-device-width: 1350px)
+  and (-webkit-min-device-pixel-ratio: 1.5)
+  and (orientation: landscape) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* ----------- iPad 1, 2, Mini and Air ----------- */
+
+/* Portrait and Landscape */
+@media only screen
+  and (min-device-width: 768px)
+  and (max-device-width: 1024px)
+  and (-webkit-min-device-pixel-ratio: 1) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Portrait */
+@media only screen
+  and (min-device-width: 768px)
+  and (max-device-width: 1024px)
+  and (orientation: portrait)
+  and (-webkit-min-device-pixel-ratio: 1) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Landscape */
+@media only screen
+  and (min-device-width: 768px)
+  and (max-device-width: 1024px)
+  and (orientation: landscape)
+  and (-webkit-min-device-pixel-ratio: 1) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* ----------- iPad 3, 4 and Pro 9.7" ----------- */
+
+/* Portrait and Landscape */
+@media only screen
+  and (min-device-width: 768px)
+  and (max-device-width: 1024px)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Portrait */
+@media only screen
+  and (min-device-width: 768px)
+  and (max-device-width: 1024px)
+  and (orientation: portrait)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Landscape */
+@media only screen
+  and (min-device-width: 768px)
+  and (max-device-width: 1024px)
+  and (orientation: landscape)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* ----------- iPad Pro 10.5" ----------- */
+
+/* Portrait and Landscape */
+@media only screen
+  and (min-device-width: 834px)
+  and (max-device-width: 1112px)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Portrait */
+/* Declare the same value for min- and max-width to avoid colliding with desktops */
+
+@media only screen
+  and (min-device-width: 834px)
+  and (max-device-width: 834px)
+  and (orientation: portrait)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Landscape */
+/* Declare the same value for min- and max-width to avoid colliding with desktops */
+
+@media only screen
+  and (min-device-width: 1112px)
+  and (max-device-width: 1112px)
+  and (orientation: landscape)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* ----------- iPad Pro 12.9" ----------- */
+
+/* Portrait and Landscape */
+@media only screen
+  and (min-device-width: 1024px)
+  and (max-device-width: 1350px)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Portrait */
+/* Declare the same value for min- and max-width to avoid colliding with desktops */
+
+@media only screen
+  and (min-device-width: 1024px)
+  and (max-device-width: 1024px)
+  and (orientation: portrait)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Landscape */
+/* Declare the same value for min- and max-width to avoid colliding with desktops */
+
+@media only screen
+  and (min-device-width: 1366px)
+  and (max-device-width: 1350px)
+  and (orientation: landscape)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+/* ----------- iPad 1, 2, Mini and Air ----------- */
+@media only screen
+  and (min-device-width: 768px)
+  and (max-device-width: 1024px)
+  and (orientation: portrait)
+  and (-webkit-min-device-pixel-ratio: 1) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+/* ----------- iPad 3, 4 and Pro 9.7" ----------- */
+@media only screen
+  and (min-device-width: 768px)
+  and (max-device-width: 1024px)
+  and (orientation: portrait)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* ----------- Galaxy Tab 2 ----------- */
+
+/* Portrait and Landscape */
+@media
+  (min-device-width: 800px)
+  and (max-device-width: 1280px) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Portrait */
+@media
+  (max-device-width: 800px)
+  and (orientation: portrait) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Landscape */
+/* @media
+  (max-device-width: 1280px)
+  and (orientation: landscape) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+} */
+
+/* ----------- Galaxy Tab S ----------- */
+
+/* Portrait and Landscape */
+@media
+  (min-device-width: 800px)
+  and (max-device-width: 1280px)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Portrait */
+@media
+  (max-device-width: 800px)
+  and (orientation: portrait)
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Landscape */
+@media
+  (max-device-width: 1023px)
+/*   and (orientation: landscape) */
+  and (-webkit-min-device-pixel-ratio: 2) {
+    .only-mobile {
+        display:flex;
+    }
+    .only-desktop {
+        display:none;
+    }
+}
+
+/* Laptop*/
+
+@media screen
+  and (min-width: 1024px)
+  and (max-width: 3025px)
+ /*  and (orientation: landscape) */
+   {
+    .only-mobile {
+        display:none;
+    }
+    .only-desktop {
+        display:block;
+    }
+}
+
+/* @media (min-width:769px) and (max-width:1024px){
+    .only-mobile {
+        display:none;
+    }
+    .only-desktop {
+        display:block;
+    }
+} */
+
+

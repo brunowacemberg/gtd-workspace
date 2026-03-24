@@ -1,0 +1,60 @@
+/* These inject tags are used for dynamically creating imports for themelet styles, you can place them where ever you like in this file. */
+
+
+/* inject:imports */
+
+@import 'liferay-font-awesome/scss/font-awesome';
+@import 'liferay-font-awesome/scss/glyphicons';
+@import "./colores.scss";
+
+/* endinject */
+
+
+/* This file allows you to override default styles in one central location for easier upgrade and maintenance. */
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+#wrapper {
+    padding: 0;
+    width: 80%;
+    margin: auto;
+}
+
+.portlet-header {
+    display: none;
+}
+
+
+/* header {
+    .portlet-topper {
+        display: block;
+    }
+} */
+
+.menu-principal-sitios {
+    header {
+        &.portlet-topper {
+            display: block;
+            margin-top: 100px;
+        }
+        menu {
+            .dropdown.portlet-options {
+                top: -40px;
+            }
+        }
+    }
+}
+
+.sheet {
+    .sheet-text {
+        form {
+            .button-holder {
+                button {
+                    background-color: #9b9fa5;
+                }
+            }
+        }
+    }
+}

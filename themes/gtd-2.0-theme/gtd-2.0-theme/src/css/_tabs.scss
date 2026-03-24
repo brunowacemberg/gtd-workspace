@@ -1,0 +1,108 @@
+.center-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+button.tabs__tab {
+    background: $texto-blanco-tabs !important;
+    border: none;
+    border-radius: 0 24px 0 0;
+    padding: 10px 28px 6px 28px;
+    border-bottom: solid 8px $principal__azul-oscuro;
+    color: $azul-tabs;
+}
+button.tabs__tab h6{
+    color:$azul-tabs ;
+}
+
+button.tabs__tab.active {
+    background: $principal__azul-oscuro !important;
+    border: none;
+    border-radius: 0 24px 0 0;
+    padding: 12px 28px 5px 28px;
+    border-bottom: solid 6px $principal__azul-oscuro;
+    color: $blanco;
+}
+button.tabs__tab.active h6{
+    color: $blanco !important;
+}
+.linea-bottom {
+    border-bottom: 10px solid $principal__azul-oscuro;
+}
+.tabs-plan {
+    display: flex;
+    align-items: center;
+    span {
+        margin-right: 1.5rem;
+        font-size: 20px;
+        font-weight: 400;
+        color: $color-headings;
+    }
+}
+ #wrapper .content-tabs-xl {
+    background: transparent;
+
+}
+#wrapper .tabs-control-xl {
+    justify-content: center;
+    display: flex;
+    padding: 3rem;
+}
+#wrapper .tabs-xl-links {
+    border-radius: 0px 24px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
+    background-color: $azul-tabs;
+    width: 170px;
+    height: 170px;
+    margin-right: 2rem;
+    border: none;
+}
+#wrapper .tabs-xl-links:hover {
+    background-color: $blanco-tabs;
+}
+
+#wrapper .tabs-xl-links h6 {
+    color: $texto-blanco-tabs;
+    text-decoration: none;
+    width: 100%;
+    text-align: center;
+}
+#wrapper a.tabs-xl-links{
+    text-decoration: none;
+}
+#wrapper .tabs-xl-links .icono {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 24px 48px 16px 48px;
+}
+#wrapper .tabs-xl-links .icono img {
+    width: 72px;
+    height: 72px;
+    transform: rotate(0);
+    transition: all 0.3s ease-in;
+}
+#wrapper .tabs-xl-links.active {
+    background-color: $texto-blanco-tabs;
+}
+#wrapper .tabs-xl-links.active h6 {
+    color: $azul-tabs;
+}
+#wrapper .tabs-xl-links.active::after {
+    content: "";
+    display: block;
+    position: relative;
+    bottom: -44px;
+    margin: auto;
+    width: 60px;
+    height: 30px;
+    border-bottom: solid 30px $texto-blanco-tabs;
+    border-left: solid 30px transparent;
+    border-right: solid 30px transparent;
+}

@@ -1,0 +1,24 @@
+{
+	"$schema": "https://raw.githubusercontent.com/liferay/liferay-js-toolkit/master/resources/schemas/configuration.schema.json",
+	"portletInstance": {
+		"fields": {
+			"field": {
+				"type": "string",
+				"name": "Field"
+			},
+            "placeHolder": {
+				"type": "string",
+				"name": "Placeholder"
+			},
+            "identificador": {
+				"type": "string",
+				"name": "Identificador",
+				"default": "ruc"
+			},
+			"formInstanceId": {
+				"type": "string",
+				"name": "formInstanceId"
+			}
+		}
+	}
+}

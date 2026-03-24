@@ -1,0 +1,14 @@
+{
+	"$schema": "https://raw.githubusercontent.com/liferay/liferay-js-toolkit/master/resources/schemas/configuration.schema.json",
+	"system": {
+		"category": "vs-gtd-record-form",
+		"name": "vs-gtd-record-form",
+		"fields": {
+			
+		}
+	},
+	"portletInstance": {
+		"fields": {
+		}
+	}
+}

@@ -1,0 +1,35 @@
+{
+	"$schema": "https://raw.githubusercontent.com/liferay/liferay-js-toolkit/master/resources/schemas/configuration.schema.json",
+	"portletInstance": {
+		"fields": {
+			"categoryId": {
+				"type": "string",
+				"name": "CategoryId"
+			},
+			"formInstanceId": {
+				"type": "string",
+				"name": "formInstanceId"
+			},
+			"emailsEjecutivos": {
+				"type": "string",
+				"name": "emailsEjecutivos", 
+				"default": "Aron.Aguilera@grupogtd.com, eamiranda@ext.grupogtd.com, GCasanova@ext.grupogtd.com, mchau@ext.grupogtd.com, acatalan@ext.grupogtd.com, iosses@ext.grupogtd.com, ffernandez@grupogtd.com , ctoledo@verticallsoft.cl"
+			},
+			"contentEmailEjecutivo": {
+				"type": "string",
+				"name": "contentEmailEjecutivo", 
+				"default": "info_hogar_cotizacion_cl-1"
+			},
+			"contentEmailCliente": {
+				"type": "string",
+				"name": "contentEmailCliente", 
+				"default": "mail-gtd-notificacion-hogar"
+			},
+			"mode": {
+				"type": "boolean",
+				"name": "mode", 
+				"default": false
+			}
+		}
+	}
+}

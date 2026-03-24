@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<!DOCTYPE look-and-feel PUBLIC "-//Liferay//DTD Look and Feel 7.3.0//EN" "http://www.liferay.com/dtd/liferay-look-and-feel_7_3_0.dtd">
+
+<look-and-feel>
+	<compatibility>
+		<version>7.3.0+</version>
+	</compatibility>
+	<theme id="secure-soft" name="SecureSoft">
+		<template-extension>ftl</template-extension>
+		<settings>
+			<setting configurable="true" key="show-landing-page" options="true,false" type="select" value="false"/>
+			<setting configurable="true" key="show-nav-segemento-derecho" options="true,false" type="select" value="false"/>
+			<setting key="footer-col-4" value="" type="textarea" configurable="true"> </setting>
+			<setting key="footer-derechos"  type="textarea" configurable="true" value="Todos los derechos reservados, Gtd © 2022"> </setting>
+			<setting key="footer-direccion" value="" type="textarea" configurable="true" > </setting>
+			<setting key="footer-callcenter" value="" type="textarea" configurable="true" > </setting>
+			<setting key="footer-redes-sociales" value="" type="textarea" configurable="true"> </setting>
+			<setting key="header-redes-sociales" value="" type="textarea" configurable="true"> </setting>
+			<setting key="movil-logotipo" value="" type="textarea" configurable="true"> </setting>
+			<setting key="google.tag.manager.header.script" value="" type="textarea" configurable="true"> </setting>
+			<setting key="google.tag.manager.body.script" value="" type="textarea" configurable="true"> </setting>
+			<!-- MAYORISTA -->
+			<setting key="footer-col-4-mayorista" value="" type="textarea" configurable="true"> </setting>
+			<setting key="footer-derechos-mayorista"  type="textarea" configurable="true" value="Todos los derechos reservados, Gtd © 2022"> </setting>
+			<setting key="footer-direccion-mayorista" value="" type="textarea" configurable="true" > </setting>
+			<setting key="footer-callcenter-mayorista" value="" type="textarea" configurable="true" > </setting>
+			<setting key="footer-redes-sociales-mayorista" value="" type="textarea" configurable="true"> </setting>
+			<setting key="movil-logotipo-mayorista" value="" type="textarea" configurable="true"> </setting>
+			<!-- MODAL ACEPTACION COOKIE -->
+			<setting configurable="true" key="show-modal-cookie" type="checkbox" value="false" />
+
+		</settings>
+		<portlet-decorator id="barebone" name="Barebone">
+			<portlet-decorator-css-class>portlet-barebone</portlet-decorator-css-class>
+		</portlet-decorator>
+		<portlet-decorator id="borderless" name="Borderless">
+			<portlet-decorator-css-class>portlet-borderless</portlet-decorator-css-class>
+		</portlet-decorator>
+		<portlet-decorator id="decorate" name="Decorate">
+			<default-portlet-decorator>true</default-portlet-decorator>
+			<portlet-decorator-css-class>portlet-decorate</portlet-decorator-css-class>
+		</portlet-decorator>		
+	</theme>
+</look-and-feel>

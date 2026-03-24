@@ -1,0 +1,224 @@
+.barra_navegacion {
+    display: flex;
+    flex-direction: column;
+    .menu-principal-sitios {
+        background: white;
+        padding-left: 184px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        font-size: 12px;
+        li.active a {
+            font-weight: bold;
+        }
+        a {
+            display: flex;
+            align-items: center;
+            height: 100%;
+            padding: 0 24px;
+            text-transform: uppercase;
+            color: #5A606F;
+            text-decoration: none;
+            background: white;
+            transition: all 0.3s ease-in;
+            &.active {
+                font-weight: bold
+            }
+            // &:before {
+            //     content: "";
+            //     display: block;                
+            //     width: 12px;
+            //     height: 12px;
+            //     background-size: contain;
+            //     background-repeat: no-repeat;
+            //     background-position: center;
+            //     margin-right: 5px;
+            // }    
+            // &:nth-child(1):before {                
+            //     background-image: url("/documents/37344/47803/Home+%E2%80%93+4.png");                
+            // }
+            // &:nth-child(2):before {                
+            //     background-image: url("/documents/37344/47803/Small+business+%E2%80%93+4.png");                
+            // }
+            // &:nth-child(3):before {                
+            //     background-image: url("/documents/37344/47803/Business+%E2%80%93+4.png");                
+            // }
+            // &:nth-child(4):before {                
+            //     background-image: url("/documents/37344/47803/Coportations+%E2%80%93+4.png");                
+            // }
+            // &:nth-child(5):before {                
+            //     background-image: url("/documents/37344/47803/Wholesalers+%E2%80%93+4.png");                
+            // }
+            // &:hover {
+            //     color: $azul-tabs;
+            //     background: #EEF2F9;
+            //     &:nth-child(1):before {                    
+            //         background-image: url("/documents/37344/47797/Home.png");                    
+            //     }
+            //     &:nth-child(2):before {                    
+            //         background-image: url("/documents/37344/47797/Small+business.png");                    
+            //     }
+            //     &:nth-child(3):before {                    
+            //         background-image: url("/documents/37344/47797/Business.png");                    
+            //     }
+            //     &:nth-child(4):before {                    
+            //         background-image: url("/documents/37344/47797/Coportations.png");                    
+            //     }
+            //     &:nth-child(5):before {                    
+            //         background-image: url("/documents/37344/47797/Wholesalers.png");                    
+            //     }
+            // }
+        }
+    }
+    #navigation {
+        border-top: 8px solid $principal__azul-oscuro;
+        background-color: $principal__azul-claro;
+        ul {
+            display: flex;
+            margin-bottom: 0;
+            min-height: 64px;
+            align-items: center;
+            padding-left: 184px;
+            li {
+                padding: 5px;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                padding: 0 16px;
+                z-index: 50;
+                &> {
+                    min-height: 64px;
+                }
+                &.has-children {
+                    position: relative;
+                    // &:hover {
+                    //     position: static;
+                    // }
+                    a {
+                        &::after {
+                            display: block;
+                            content: "";
+                            width: 7px;
+                            height: 7px;
+                            border-left: 2px solid white;
+                            border-bottom: 2px solid white;
+                            transform: rotate(-45deg);
+                            margin-left: 8px;
+                        }
+                    }
+                }
+                ul.child-menu {
+                    position: fixed;
+                    top: 112px;
+                    left: 0;
+                    background: white;
+                    width: 100%;
+                    height: max-content;
+                    z-index: 100;
+                    padding: 40px 0 40px 184px;
+                    border-radius: 0 0 48px 48px;
+                    a {
+                        color: $principal__azul-claro;
+                    }
+                    li {
+                        margin: 8px 0;
+                        a {
+                            &::before {
+                                display: none;
+                            }
+                        }
+                        &:hover {
+                            a {
+                                &::before {
+                                    display: none;
+                                }
+                            }
+                        }
+                    }
+                }
+                .child-menu {
+                    display: none;
+                    &:hover {
+                        display: block;
+                    }
+                }
+                &:hover>.child-menu {
+                    display: block;
+                }
+                a {
+                    display: flex;
+                    align-items: center;
+                    color: white;
+                    text-decoration: none;
+                }
+            }
+        }
+        &>ul {
+            &>li {
+                min-height: 64px;
+                position: relative;
+                a:before {
+                    content: "";
+                    display: block;
+                    height: 5px;
+                    background: transparent;
+                    border-radius: 20px 20px 0 0;
+                    position: absolute;
+                    bottom: 0;
+                    width: 70%;
+                    margin: auto;
+                    left: 16%;
+                    transition: all 0.2s ease-in;
+                }
+                &:hover {
+                    a:before {
+                        content: "";
+                        display: block;
+                        height: 5px;
+                        background: orange;
+                        border-radius: 20px 20px 0 0;
+                        position: absolute;
+                        bottom: 0;
+                        width: 70%;
+                        margin: auto;
+                        left: 16%;
+                    }
+                }
+                &.selected {
+                    a:before {
+                        content: "";
+                        display: block;
+                        height: 8px;
+                        background: orange;
+                        border-radius: 20px 20px 0 0;
+                        position: absolute;
+                        bottom: 0;
+                        width: 70%;
+                        margin: auto;
+                        left: 16%;
+                    }
+                }
+            }
+        }
+    }
+    .barra_navegacion__logo {
+        width: 455px;
+        margin: 0;
+        position: absolute;
+        display: flex;
+        align-items: center;
+        z-index: 200;
+        top: 0;
+        img {
+            width: 74%;
+            filter: drop-shadow(5px 0px 19px #222222a8);
+        }
+    }
+}
+
+#layout_69,
+#layout_157,
+#layout_96,
+.asset-full-content .component-title {
+    display: none;
+}

@@ -1,0 +1,107 @@
+#wrapper {
+    @import "normal";
+    @import "custom";
+    @import "general";
+    @import "componentes-basicos";
+    @import "home";
+    @import "menu";
+    @import "mega-menu";
+    @import "footer";
+    @import "accordion";
+    @import "modal";
+    @import "forms";
+    @import "sidebar";
+    @import "clases-custom";
+    @import "tabs";
+    @import "media-query";
+}
+
+#wrapper {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.dropdown-menu {
+    z-index: 10000;
+}
+
+.boton-contactanos-mobile {
+    display: none;
+}
+
+.taglib-text.hide-accessible {
+    display: none;
+}
+
+.has-edit-mode-menu {
+    #wrapper {
+        header {
+            &.portlet-topper {
+                display: block;
+            }
+            menu {
+                .dropdown.portlet-options {
+                    top: -40px;
+                }
+            }
+        }
+    }
+}
+
+.has-control-menu {
+    #wrapper {
+        .barra_navegacion {
+            #navigation {
+                ul {
+                    li {
+                        ul {
+                            top: 168px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.page-editor__sidebar {
+    top: 119px;
+}
+
+/* mostrar modal categorias */
+
+.modal-dialog.dialog-iframe-modal {
+    display: block;
+}
+
+@import "sticky";
+@import "fondos-paginas";
+@import "general-mobile";
+@import "componentes-basicos-tablet";
+@import "componentes-basicos-mobile";
+@import "pager-por-segmentos";
+@import "shame";
+
+/* modificacion titulo articulos-noticias */
+
+/*Correccion modal  mobile porque todas las*/
+body.mobile #wrapper {
+    .modal.show {
+        .modal-dialog {
+            max-width: initial;
+        }
+    }
+}
+/*Correccion buscador solo mayoristas*/
+.mayoristas .navigation-gtd-movil {
+    button.navbar-buscador  {
+        display:none !important;
+    }
+}
+
+
+
+
+
+

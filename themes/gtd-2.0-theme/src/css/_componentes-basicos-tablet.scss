@@ -1,0 +1,1230 @@
+@media screen and (min-width: 571px) and (max-width: 1080px) {
+    #wrapper {
+
+    
+    /*
+
+    TABS XL
+
+    */
+    .content-tabs-xl {
+        display: flex;
+        flex-direction: row;
+        overflow: scroll;
+        overflow-y: hidden;
+            .container {
+            .tabs-control-xl {
+                .tabs__tab.tabs-xl-links {
+                    margin-right: 0.6rem;
+                    height: 8.5rem;
+                    .icono {
+                        img {
+                            width: auto;
+                            height: 42px;
+                        }
+                    }
+                }
+                .tabs__tab.active.tabs-xl-links::after {
+                    content: "";
+                    background-image: url("https://qa-web2.gtd.cl/documents/1600005/0/triangulo_redondeado.svg/768a977e-8d52-5d0f-70bc-8a8db209724b?version=1.0&t=1643644477490&imagePreview=1");
+                    display: block;
+                    position: relative;
+                    bottom: -2.5rem;
+                    margin: auto;
+                    width: 3.5rem;
+                    height: 7.5rem;
+                    background-repeat: no-repeat;
+                }
+            }
+        }
+    }
+    /*
+
+    TABS
+
+    */
+    .center-content {
+
+        .tabs__control {
+            .tabs-plan {
+                span {
+                    h6 {
+                        font-size: 1rem;
+                    }
+                }
+                .tabs__tab {
+                    h6 {
+                        font-size: 1rem;
+                    }
+                }
+                .tabs__tab.active {
+                    padding: 12px 28px 6px 28px;
+                    h6 {
+                        font-size: 1rem;
+                    }
+                }
+            }
+        }
+    }
+    /*
+
+    TAG
+
+    */
+
+    .tag {
+
+        &.tag-primario {
+            height: auto;
+            padding: 8px 1rem;
+            font-size: 0.8rem;
+            margin-bottom: 0;
+            max-width: 22vw;
+        img {
+            width: 20px;
+        }
+        }
+    }
+
+
+
+    /*
+
+
+    CARD PRODUCTOS
+
+
+    */
+
+
+    .card-productos {
+        margin: 2rem 0;
+        .card-productos__container-general {
+            .card-productos__container-general__filas {
+                padding: 0.5rem 1rem;
+                .card-productos__container-general__fila-info {
+                    picture {
+                        img {
+                            width: 2rem;
+                            height: 2rem;
+                        }
+                    }
+                    .card-productos__container-general__fila-info__texto {
+                        h6 {
+                            font-size: 1rem;
+                        }
+                    }
+                }
+            }
+            .card-productos__container-general__precio {
+                padding: 0.5rem 1rem 0 1rem;
+                h2 {
+                    font-size: 1.8rem;
+                }
+                span {
+                    font-size: 12px;
+                }
+            }
+            .card-productos__container__incluye-servicios {
+                padding: 0 1rem;
+                .card-productos__container__incluye-servicios__filas {
+                    .card-productos___container__incluye-servicios__fila-info {
+                        picture {
+                            margin-top: 6px;
+                            width: 1.5rem;
+                            margin-right: 8px;
+                        }
+                        .card-productos__container__incluye-servicios__fila-info__texto {
+                            width: 80% !important;
+                            }
+                    }
+                }
+            }
+            .boton-principal {
+                width: 77%;
+            }
+        }
+        &.desplegable {
+            margin: 3rem 0rem;
+            .card-productos__container-general {
+                .card-productos__container-general__filas {
+                    .card-productos__container-general__fila-info {
+                        .carousel {
+                            &.slide {
+                                .carousel-inner {
+                                    height: 20vh;
+                                    width: 23vh;
+                                    margin-right: 1rem;
+                                    margin-left: 0;
+                                }
+                            }
+
+                        }
+                        .card-productos__container-general__fila-info__texto {
+                            padding: 16px;
+                        }
+                    }
+                }
+                .card-productos__container-general__precio {
+                    width: 100%;
+                    padding-right: 24px;
+                    padding-left: 0;
+                    margin-left: auto;
+                    .card-productos__container-general__precio_texto {
+                        margin-right: 0;
+                    h2 {
+                        font-size: 2rem;
+                    }
+                    }
+                    p {
+                        margin-top: 0;
+                        margin-bottom: 1rem;
+                        margin-right: 0;
+                    }
+                    .boton-principal {
+                        width: 83%;
+                        p {
+                            font-size: 1rem;
+                            margin-bottom: 0.3rem;
+                        }
+                    }
+                }
+            }
+        }
+        &.minima {
+            margin: 0.5rem;
+            .card-productos__container-general {
+                .card-productos__container-general__filas {
+                    .card-productos__container-general__fila-info {
+                        picture {
+                            padding-top: 16px;
+                            padding-left: 0;
+                            img {
+                                height: auto;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        &.microsoft {
+            .card-productos__container-general {
+                .card-productos__container-general__imagen {
+                    padding: 0 28px;
+                }
+            }
+        }
+    }
+    /*
+
+    CARD SECUNDARIA
+
+        */
+    .card-secundaria {
+        background-color: $blanco;
+        border-radius: 24px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: 2rem;
+        .card-secundaria__contenido {
+            width: 100%;
+            .card-secundaria__texto {
+                padding: 17px 22px 0 22px;
+                h5 {
+                    font-weight: bold;
+                    &:nth-child(2) {
+                        margin-top: 14px;
+                        margin-bottom: 22px;
+                    }
+                }
+                h4 {
+                    font-weight: bold;
+                    margin-top: 22px;
+                }
+                p {
+                    &:nth-child(2) {
+                        margin-top: 12px;
+                    }
+                    &:nth-child(3) {
+                        margin-top: 16px;
+                        margin-bottom: 8px;
+                    }
+                }
+            }
+            .card-secundaria__links {
+                display: flex;
+                flex-direction: row;
+                justify-content: flex-end;
+            }
+        }
+        &.variacion-boton-primario {
+            .card-secundaria__links {
+                .boton-principal {
+                    height: max-content;
+                    margin: 24px;
+                }
+            }
+        }
+        &.variacion-boton-primario {
+            .card-secundaria__contenido {
+                .card-secundaria__texto {
+                    h5 {
+                        margin-bottom: 11px;
+                    }
+                    p:nth-child(2) {
+                        margin-top: 11px;
+                    }
+                }
+            }
+            .card-secundaria__links {
+                justify-content: center;
+                padding: 0 24px;
+                display: flex;
+                flex-direction: column;
+                .boton-principal {
+                    height: max-content;
+                    font-size: 16px;
+                }
+                a {
+                    &:nth-child(2) {
+                        margin-top: -14px;
+                        margin-bottom: 22px;
+                        color: #5175b9;
+                        text-decoration: underline;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+        &.grilla-completa {
+            /*padding-bottom: 0;
+margin: 20px 0;*/
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            .card-secundaria__imagen {
+                width: 40%;
+                min-height: 220px;
+            }
+            .card-secundaria-contenido {
+                width: 60%;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                .card-secundaria__texto {
+                    padding: 16px 23px 0px 23px;
+                    p:nth-child(1) {
+                        margin-bottom: 13px;
+                        font-size: 16px;
+                    }
+                    h4 {
+                        margin-top: 0;
+                        margin-bottom: 8px;
+                        font-size: 20px;
+                    }
+                    p:nth-child(3) {
+                        margin-top: 0;
+                        margin-bottom: 20px;
+                        font-size: 14px;
+                    }
+                }
+                .card-secundaria__links {
+                    .boton-secundario {
+                        height: max-content;
+                    }
+                }
+            }
+            &.angosta {
+                .card-secundaria__imagen {
+                    width: 40%;
+                }
+                .card-secundaria-contenido {
+                    width: 60%;
+                }
+            }
+        }
+        &.imagen-vertical {
+            .card-secundaria__imagen {
+                width: 100%;
+                max-width: none;
+            }
+        }
+
+        &.imagen-vertical {
+            .card-secundaria__imagen {
+                width: 100%;
+                max-width: none;
+            }
+        }
+        &.producto-home {
+            .card-secundaria__imagen {
+                width: 65%;
+            }
+            .card-secundaria-contenido {
+                width: 35%;
+            }
+        }
+    }
+    /*
+
+    CARD TERCIARIA
+
+    */
+    .card-terciaria {
+        background-color: $blanco;
+        border-radius: 0px 24px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-left: 0;
+        padding-right: 0;
+        .card-terciaria__contenido {
+            background-color: $blanco;
+            padding: 16px 24px 24px 24px;
+            border-radius: 0px 24px;
+            width: 100%;
+            .card-terciaria__contenido__texto {
+                h4 {
+                    margin-bottom: 15px;
+                }
+                h5 {
+                    margin-bottom: 10px;
+                }
+                p {
+                    margin-bottom: 20px;
+                }
+            }
+            div {
+                .boton-terciario {
+                    color: $principal__azul-oscuro;
+                }
+                .boton-flecha {
+                    position: relative;
+                    .icono-flecha-derecha {
+                        border-top: solid 2px $principal__azul-oscuro;
+                        border-right: solid 2px $principal__azul-oscuro;
+                        width: 8px;
+                        height: 8px;
+                        transform: rotate(45deg);
+                        position: absolute;
+                        right: 31px;
+                        bottom: 15px;
+                    }
+                }
+                &:hover {
+                    a {
+                        color: $blanco;
+                    }
+                    .boton-flecha {
+                        .icono-flecha-derecha {
+                            border-top: solid 2px $blanco;
+                            border-right: solid 2px $blanco;
+                        }
+                    }
+                }
+            }
+        }
+        &.aling-left {
+            justify-content: center;
+            margin: 1.5rem 0;
+            display: flex;
+            flex-direction: column;
+            .card-terciaria__icono {
+                height: 63px;
+                padding: 12px 16px;
+                img {
+                    width: 40px;
+                    height: 40px;
+                }
+            }
+            .card-terciaria__contenido {
+                width: 100%;
+                padding: 0 10px;
+                display: flex;
+                justify-content: center;
+                .card-terciaria__contenido__texto {
+                    display: flex;
+                    justify-content: center;
+                    text-align: center;
+                    min-height: 63px;
+                    align-items: center;
+                    h5 {
+                        font-size: 14px;
+                        margin-top: -9px;
+                        font-size: 18px;
+                        font-weight: bold;
+                    }
+                    p {
+                        display: none;
+                    }
+                }
+            }
+            .card-terciaria__links {
+                .boton-terciario {
+                    display: flex;
+                }
+            }
+            &.links {
+                margin: 1rem 0;
+                .card-terciaria__icono {
+                    height: 12vh;
+                }
+                .card-terciaria__contenido {
+                    height: auto;
+                    .card-terciaria__contenido__texto {
+                        flex-direction: column;
+                        align-items: initial;
+                        .card-terciaria__contenido__texto-links {
+                            a {
+                                p {
+                                    display: flex;
+                                    margin-bottom: 0;
+                                }
+                            }
+                            .boton-flecha {
+                                .icono-flecha-derecha {
+                                    right: 0px;
+                                    top: -12px;
+
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            &.azul-tabs {
+                .card-terciaria__contenido {
+                    width: 100%;
+                    .card-terciaria__contenido__texto {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+        &.variacion-color {
+            border-radius: 0 24px;
+            .card-terciaria__icono {
+                img {
+                    width: 52px;
+                    height: 52px;
+                }
+            }
+            .card-terciaria__contenido {
+                display: none;
+            }
+            .card-terciaria__links {
+                background-color: $opaca-brillante__azul-claro2;
+                border-radius: 0 0 0 24px;
+                .boton-terciario {
+                    background-color: $blanco;
+                    padding: 6px 20px;
+                    p {
+                        font-size: 0.9rem;
+                    }
+                    .boton-flecha {
+                        display: none;
+                    }
+                }
+            }
+        }
+        &.variacion-color-vertical-minima {
+            display: flex;
+            flex-direction: column;
+            height: auto;
+            .card-terciaria__icono {
+                width: 100%;
+                img {
+                    height: 12vw;
+                    width: 12vw;
+                }
+            }
+            .card-terciaria__contenido {
+                width: 100%;
+                padding: 10px;
+                display: flex;
+                justify-content: center;
+                height: auto;
+                .card-terciaria__contenido__texto {
+                    display: flex;
+                    text-align: center;
+                    align-items: center;
+                    align-content: center;
+                    flex-direction: column;
+                    padding: 10px;
+                    h5 {
+                        margin-bottom: 17px;
+                        font-weight: 600;
+                        margin-bottom: 15px;
+                    }
+                    p {
+                        display: flex;
+                        margin-bottom: 0;
+                    }
+                }
+            }
+            &.doble-color {
+                margin: 1rem 0;
+                .card-terciaria__contenido__color {
+                    width: 100%;
+                    .card-terciaria__contenido__texto__color {
+                        font-size: 0.8rem;
+                        min-height: 24rem;
+                    }
+                }
+            }
+        }
+
+    }
+    /*
+
+    BANNER TABLET
+
+    */
+    .banner {
+        display: flex;
+        flex-direction: row;
+        margin-bottom: 48px;
+        .banner__imagenes {
+            height: auto;
+            width: 100%;
+            background-position: initial;
+            background-size: cover;
+            background-repeat: no-repeat;
+            img {
+                height: 100%;
+                border-radius: 48px 0px 0px 0px;
+            }
+        }
+        .banner__contenido {
+            width: 100%;
+            padding: 15px 22px 24px 22px;
+            h2 {
+                margin-bottom: 18px;
+                font-size: 28px;
+                margin-left: 0;
+            }
+            h5 {
+                margin-bottom: 22px;
+                font-size: 18px;
+                margin-left: 0;
+            }
+            .boton-principal {
+                width: 64%;
+            }
+        }
+        &.icono {
+            width: 47vw;
+            .banner__contenido {
+                .boton-principal__neg {
+                    width: max-content;
+                }
+                .banner__imagenes {
+                    width: max-content;
+                }
+            }
+        }
+    }
+    /*
+
+    HERO TABLET
+
+    */
+    #custom_carousel, #custom_carousel2 {
+        .carousel-inner {
+            border-top: solid 1px $principal__azul-claro;
+            display: flex;
+            flex-direction: column;
+            height: 400px;
+            width: 100%;
+            .journal-content-article {
+                &.carousel-item-next {
+                    position: absolute;
+                }
+                &.carousel-item-prev {
+                    position: absolute;
+                }
+            }
+            .hero-a {
+                background-size: cover;
+                .justify-content-end {
+                    position: relative;
+                    bottom: -87px;
+                    .hero-a__contenido {
+                        padding: 0;
+                        margin-left: 16px;
+                        margin-right: 0px;
+                        margin-bottom: 0;
+                        right: 0;
+                        .hero-a__texto-titulo {
+                            padding: 16px;
+                            border-radius: 0px 0px 0px 24px;
+                            .hero-a__texto-titulo__titulo {
+                                h2 {
+                                    font-family: "montserrat";
+                                    color: $principal__azul-claro;
+                                    margin-bottom: 16px;
+                                    font-size: 28px;
+                                }
+                            }
+                            .hero-a__texto-titulo__plan {
+                                h5 {
+                                    font-size: 18px;
+                                }
+                                h2 {
+                                    color: $color-headings;
+                                    font-size: 28px;
+                                }
+                            }
+                        }
+                    }
+                    .hero-a__precio-boton {
+                        position: absolute;
+                        background-color: $opaca-brillante__azul-oscuro2;
+                        border-radius: 24px 0px 0px 0px;
+                        height: 15vh;
+                        width: 27vh;
+                        bottom: -15px;
+                        .hero-a__precio {
+                            z-index: 10;
+                            padding: 10px 0px 0px 0px;
+                            h2 {
+                                font-family: "montserrat";
+                                font-size: 28px;
+                                text-align: right;
+                                margin-right: 0px;
+                                margin-bottom: 0;
+                                width: 87%;
+                            }
+                            h5 {
+                                color: $blanco;
+                                font-size: 18px;
+                                text-align: right;
+                                margin: 0px;
+                                width: 87%;
+                            }
+                        }
+                    }
+                    .boton-principal {
+                        z-index: 12;
+                        width: 95%;
+                        padding: 16px;
+                        min-height: 40px;
+                        right: -16px;
+                        bottom: -6px;
+                        p {
+                            font-size: 14px;
+                        }
+                    }
+                }
+            }
+            a {
+                .hero-imagen {
+                    display: none;
+                    &.tablet {
+                        display: block;
+                        height: 400px;
+                    }
+                    &.mobile {
+                        display: none;
+                    }
+                }
+            }
+        }
+        .controls {
+            display: none;
+        }
+        .carousel-indicators {
+            display: flex;
+            flex-direction: row;
+            bottom: 16px;
+            button {
+                border-radius: 50%;
+                width: 8px;
+                height: 8px;
+                border: none;
+                margin-right: 8px;
+                background-color: $gris7;
+                padding: 0;
+                &.active {
+                    background-color: $naranjo-tabs;
+                }
+            }
+        }
+        .carousel-control-prev {
+            opacity: 1;
+            display: flex;
+            flex-direction: row;
+            height: 32px;
+            width: 32px;
+            top: 365px;
+            border: none;
+            background-color: transparent;
+            left: 43%;
+            span {
+                background-image: none;
+                border-top: solid 3px $principal__naranjo;
+                border-right: solid 3px $principal__naranjo;
+                width: 8px;
+                height: 8px;
+                transform: rotate(-134deg);
+                position: absolute;
+            }
+            &:hover {
+                color: transparent;
+            }
+        }
+        .carousel-control-next {
+            display: flex;
+            flex-direction: row;
+            height: 32px;
+            width: 32px;
+            top: 365px;
+            border: none;
+            background-color: transparent;
+            right: 43.8%;
+            opacity: 1;
+            span {
+                background-image: none;
+                border-top: solid 3px $principal__naranjo;
+                border-right: solid 3px $principal__naranjo;
+                width: 8px;
+                height: 8px;
+                transform: rotate(45deg);
+                position: absolute;
+            }
+            &:hover {
+                color: transparent;
+            }
+        }
+    }
+    /*
+
+        TITLE BOX TABLET
+
+        */
+    .title-box {
+        background-image: url;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: 73px 14px 24px 14px;
+        border-radius: 0px 0px 0px 48px;
+        .container {
+            padding: 0;
+            .title-box__texto-migas {
+                padding-left: 0px;
+                padding-right: 0px;
+                h1 {
+                    color: $blanco;
+                    margin-bottom: 0;
+                    font-size: 32px;
+                }
+                h4 {
+                    color: $blanco;
+                    margin-top: -4px;
+                    margin-bottom: 14px;
+                    font-size: 20px;
+                }
+                .title-box__texto-migas__migas {
+                    margin-bottom: 0;
+                    .portlet-content {
+                        padding-top: 0;
+                        padding-bottom: 0;
+                        ol {
+                            padding: 0;
+                        }
+                    }
+                }
+            }
+        }
+        &:after {
+            content: "";
+            display: block;
+            background: linear-gradient(0deg, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%);
+            position: absolute;
+            top: 0;
+            right: 0;
+            height: 100%;
+            width: 100%;
+            z-index: 0;
+            border-radius: 0px 0px 0px 48px;
+        }
+    }
+    /*
+
+        TITLE BOX CON BOTÓN
+
+    */
+    .title-box_con-boton {
+        .boton-principal {
+            position: absolute;
+            top: 14vh;
+            right: 5vw;
+            padding: 1px 66px 1px 21px;
+            p {
+                font-size: 00.9rem;
+            }
+        }
+    }
+    /*
+
+    CONTACTO PERSONAS
+
+    */
+    .journal-content-article {
+        .grupo-titulo-p-img {
+            .grupo-titulo-p-img__contenedor {
+                p:nth-child(2) {
+                    margin-bottom: 1;
+                }
+                .grupo-titulo-p-img__contenedor__banderas {
+                    display: flex;
+                    img {
+                        height: 30px;
+                        margin-right: 2px;
+                    }
+                }
+            }
+        }
+    }
+    /*
+
+NOTICIAS LATERALES NOVEDADES
+
+
+*/
+    .noticias-laterales {
+        display: none;
+    }
+    /*
+
+
+    CARD GERENTES
+
+
+
+    */
+.card-gerentes {
+    border-radius: 24px 0;
+    height: 14vw;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    // margin-bottom: 30px;
+    word-wrap: break-word;
+    .imagen-nuestro-equipo {
+        height: 14vw;
+        width: 14vw;
+        position: relative;
+        left: -15px;
+        border-radius: 24px 0;
+    }
+    .cargos-nuestro-equipo {
+        font-size: 12px;
+        color: $color-headings;
+        font-weight: 400;
+        // margin-left: 6vw;
+        // line-height: 1.3;
+        padding-left: 1em;
+    }
+    .nombres-nuestro-equipo {
+        // margin-top: -15px;
+        // margin-left: 6vw;
+        font-size: 11px;
+        line-height: 1.5;
+        padding-bottom: 1em;
+        padding-left: 1em;
+    }
+}
+/*
+
+CONTAINER GERENTES
+
+*/
+.container-card-terciaria-inicio {
+    .portlet-content {
+        .portlet-content-container {
+            .portlet-body {
+                .container {
+                    padding-left: 0;
+                    padding-right: 0;
+                }
+            }
+        }
+    }
+}
+/*
+
+CARD GERENTE MODAL MOBILE
+
+
+*/
+.modal-dialog {
+    max-width: none;
+    .modal-body {
+        padding-left: 24px;
+        padding-right: 24px;
+        .gerente-modal {
+            margin-top: -12px;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            .gerente-modal-info {
+                display: flex;
+                flex-direction: row;
+                width: 70vh;
+                .gerente-modal-info__imagen {
+                    width: 20%;
+                    height: 150px;
+                    overflow: hidden;
+                    border-radius: 50%;
+                }
+                .gerente-modal-info__contenido {
+                    width: 80%;
+                    padding-left: 24px;
+                    h3 {
+                        font-weight: bold;
+                        margin-bottom: -4px;
+                    }
+                    h4 {
+                        margin-bottom: 6px;
+                    }
+                    .gerente-modal-info__contenido__links {
+                        h5 {
+                            &:nth-child(1) {
+                                a {
+                                    text-decoration: none;
+                                    color: $color-headings;
+                                    font-weight: normal;
+                                }
+                                margin-bottom: 0;
+                            }
+                            &:nth-child(2) {
+                                a {
+                                    text-decoration: none;
+                                    color: $color-headings;
+                                    font-weight: normal;
+                                }
+                                margin-bottom: 11px;
+                            }
+                        }
+                    }
+                }
+            }
+            .gerente-modal__contenido__texto {
+                width: 80vw;
+                height: auto;
+                margin-left: 0;
+                h6 {
+                    color: $color-headings-gris;
+                    font-weight: normal;
+                }
+            }
+        }
+    }
+}
+    /*
+
+CARD GERENTE
+
+*/
+    .card-gerentes {
+        box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        width: 43vh;
+        .cargos-nuestro-equipo {
+            font-size: inherit;
+            margin-top: 0.29em;
+        }
+        .nombres-nuestro-equipo {
+            font-size: inherit;
+        }
+    }
+    /*
+
+        FRAGMENTO TABLA COMPARATIVA
+
+    */
+    .fragmento-tabla-comparativa {
+        th {
+            display: table-cell;
+            padding: 0.25em 0.5em;
+            padding: 1em !important;
+            &:first-child {
+                padding-left: 0;
+            }
+            &:last-child {
+                padding-right: 0;
+            }
+        }
+        tr:hover:not(:first-child) {
+            background-color: #d8e7f3;
+        }
+        td {
+            display: table-cell;
+            padding: 0.25em 0.5em;
+            padding: 1em !important;
+            &:before {
+                display: none;
+            }
+            &:first-child {
+                padding-left: 0;
+            }
+            &:last-child {
+                padding-right: 0;
+            }
+        }
+    }
+    /*
+
+    FRAGMENTO ACORDION
+    */
+    .fragmento-acordeon-colapsable .accordion-button.collapsed h5.titulo-colapsable {
+        max-width: 93% !important;
+        }
+        /*
+
+        CARUSEL CARD-PRODUCTOS
+
+        */
+
+        .content-wcm {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            width: 100%;
+            justify-content: center;
+        }
+        /*
+
+FRAGMENTO TABS
+
+    */
+    .component-tabs {
+        div#navigationBarCollapse {
+            overflow-x: scroll;
+        }
+    }
+
+    /*
+
+
+    COTIZADOR
+
+
+    */
+
+    .cotizador {
+        &.container {
+            max-width: unset;
+            .row {
+                flex-direction: column;
+                .navegacion-cotizador {
+                    max-width: 100%;
+                    .hidden-xs {
+                        h3 {
+                            font-size: 1.5rem;
+                        }
+                        ul.cotizador-categories.list-unstyled.loaded {
+                            li.cotizador-category-group {
+                                a.category-group-header {
+                                    padding-left: 2em;
+                                }
+                                ul.cotizador-main-categories {
+                                    display: flex;
+                                    padding-left: 0.2rem;
+                                    padding-top: 0.2rem;
+                                    margin-top: 0.5rem;
+                                    justify-content: space-evenly;
+                                    li {
+                                        .cotizador-category.media {
+                                            display: flex;
+                                            flex-direction: row;
+                                            font-size: 0.8rem;
+                                            margin-left: 0;
+                                            margin-right: 0.5rem;
+                                            margin-bottom: 1rem;
+                                            margin-top: 0.5rem;
+
+                                            .media-left {
+                                                &.media-middle {
+                                                    padding: 1rem;
+                                                    margin-right: 0.8rem;
+                                                    width: 100%;
+                                                    background-size: 2rem;
+                                                    margin-top: 0.5rem;
+                                                }
+                                            }
+                                            .media-body {
+                                                &.media-middle {
+                                                    padding-top: 1rem;
+                                                    padding-bottom: 0.5rem;
+                                                    font-size: 1rem;
+                                                }
+                                            }
+                                        }
+                                        &.active {
+                                            margin-top: 0;
+                                            background-color: transparent;
+                                            .cotizador-category.media {
+                                                .media-left {
+                                                    &.media-middle {
+                                                        background-size: 2.2rem;
+                                                    }
+                                                }
+                                            }
+                                        }
+                                        &:nth-of-type(1) {
+                                            margin-top: 0;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                .planes-comparar {
+                    max-width: 100%;
+                    .product-wrapper.featured-product.destacado {
+                        .product-body {
+                            .info-plan {
+                                h5 {
+                                    font-size: 2.5em;
+                                }
+                            }
+                        }
+                    }
+                    .container-product-default {
+                        flex-direction: column;
+                        .product-wrapper.featured-product {
+                            width: 100%;
+                            padding: 0.8rem 1.5rem !important;
+                            .product-internet {
+                                .product-footer {
+                                    flex-direction: row;
+                                    justify-content: end;
+                                    .btn-mas-informacion {
+                                    margin-right: 1rem;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                .col-md-3 {
+                    max-width: 100%;
+                    .productos-comparar {
+                        margin-bottom: 2rem;
+                        .cotizador-header {
+                            margin-top: 0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    }
+}
