@@ -6,7 +6,8 @@
             "modules/vs-gtd-contacto-ejecutivo",
             "modules/vs-gtd-cotizador",
             "modules/vs-gtd-consulta-imei",
-            "themes/gtd-2.0-theme"
+            "themes/gtd-2.0-theme",
+            "themes/secure-soft-theme"
         ]
     }
 }
