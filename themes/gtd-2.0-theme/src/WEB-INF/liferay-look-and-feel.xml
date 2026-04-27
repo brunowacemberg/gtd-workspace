@@ -28,7 +28,11 @@
 			<setting key="footer-callcenter-mayorista" value="" type="textarea" configurable="true" > </setting>
 			<setting key="footer-redes-sociales-mayorista" value="" type="textarea" configurable="true"> </setting>
 			<setting key="movil-logotipo-mayorista" value="" type="textarea" configurable="true"> </setting>
-
+			<!-- MODAL ACEPTACION COOKIE -->
+			<setting configurable="true" key="show-modal-cookie" type="checkbox" value="false"></setting>
+			<setting key="ocultar-efecto-label" configurable="true" type="checkbox" value="false"></setting>
+			<!-- JS THEME -->
+			<setting key="custom-footer-script" value="" type="textarea" configurable="true" />
 		</settings>
 		<portlet-decorator id="barebone" name="Barebone">
 			<portlet-decorator-css-class>portlet-barebone</portlet-decorator-css-class>

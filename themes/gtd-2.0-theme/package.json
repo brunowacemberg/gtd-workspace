@@ -21,9 +21,9 @@
     "gulp-uglify": "^3.0.2",
     "liferay-font-awesome": "^3.4.2",
     "liferay-frontend-common-css": "1.0.4",
-    "liferay-frontend-theme-styled": "5.0.15",
-    "liferay-frontend-theme-unstyled": "5.0.20",
-    "liferay-theme-tasks": "^10.4.0"
+    "liferay-frontend-theme-styled": "5.0.54",
+    "liferay-frontend-theme-unstyled": "5.0.50",
+    "liferay-theme-tasks": "10.5.3"
   },
   "scripts": {
     "init": "gulp init",

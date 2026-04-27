@@ -1,15 +1,15 @@
 <nav class="navbar navbar-expand-lg navigation-gtd nav-sticky">
 		<div class="barra_navegacion__logoMovil movil_footer">
-            <img class="lazyload" data-src="${images_folder}/gtd/logotipos/Logo-Gtd-blanco.svg" alt="logotipo gtd">
+            <img class="lazyload" data-src="${images_folder}/gtd/logotipos/Logo-Gtd-blanco.svg" alt="">
         </div>
-		<button class="navbar-buscador" type="button" aria-label="buscador gtd">
+		<button class="navbar-buscador" type="button">
 			<div class="buscador-toggle">
 				<div class="buscador">
-					<img class="lazyload" alt="buscador gtd" data-src="${images_folder}/gtd/iconos/search-solid-blanco.svg" />
+					<img class="lazyload" data-src="${images_folder}/gtd/iconos/search-solid-blanco.svg" />
 				</div>
 			</div>
 		</button>
-		<button class="navbar-toggler collapsed" alt="menu gtd colapsado" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-content">
+		<button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-content">
 			<div class="hamburger-toggle">
 			<div class="hamburger">
 				<span></span>
@@ -47,7 +47,7 @@
 
 				<#if nav_item.hasChildren()>
 				<li class="nav-item dropdown dropdown-mega position-static ${nav_item_css_class}" id="layout_${nav_item.getLayoutId()}" role="presentation">
-					<a  class="nav-link dropdown-toggle" ${nav_item_attr_has_popup} alt="menu item" href="${nav_item.getURL()}" ${nav_item.getTarget()} ><span><@liferay_theme["layout-icon"] layout=nav_item_layout /> ${nav_item.getName()}</span></a>
+					<a  class="nav-link dropdown-toggle" ${nav_item_attr_has_popup} href="${nav_item.getURL()}" ${nav_item.getTarget()} ><span><@liferay_theme["layout-icon"] layout=nav_item_layout /> ${nav_item.getName()}</span></a>
 					<div class="dropdown-menu shadow">
 						<div class="mega-content px-4">
 							<div class="despliegue-megaMenu">
@@ -77,7 +77,7 @@
 
 
 														<li class="${nav_child2_css_class}" id="layout_${nav_child2.getLayoutId()}" role="presentation">
-															<a aria-labelledby="layout_${nav_child2.getLayoutId()}" href="${nav_child2.getURL()}" ${nav_child2.getTarget()} >${nav_child2.getName()}</a>
+															<a aria-labelledby="layout_${nav_child2.getLayoutId()}" href="${nav_child2.getURL()}" ${nav_child2.getTarget()}  data-senna-off="true" >${nav_child2.getName()}</a>
 														</li>
 													</#list>
 												</ul>
@@ -91,7 +91,7 @@
 
 				<#else>
 				<li class="${nav_item_css_class}" id="layout_${nav_item.getLayoutId()}" role="presentation">
-					<a  ${nav_item_attr_has_popup} href="${nav_item.getURL()}" aria-label="menu subitem" ${nav_item.getTarget()} ><span><@liferay_theme["layout-icon"] layout=nav_item_layout /> ${nav_item.getName()}</span></a>
+					<a  ${nav_item_attr_has_popup} href="${nav_item.getURL()}" ${nav_item.getTarget()} data-senna-off="true"><span><@liferay_theme["layout-icon"] layout=nav_item_layout /> ${nav_item.getName()}</span></a>
 
 				</#if>
 			</li>

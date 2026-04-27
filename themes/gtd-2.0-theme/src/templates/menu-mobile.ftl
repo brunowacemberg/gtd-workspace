@@ -3,21 +3,21 @@
 	<#if show_logo_menu>
 		<div class="barra_navegacion__logoMovil ">
 			<a href="${site_default_url}">
-            	<img data-src="${header_movil_logotipos}" alt="" class="lazyload" alt="logo movil">
+            	<img data-src="${header_movil_logotipos}" alt="" class="lazyload">
 			</a>
         </div>
 	</#if>
-	<button class="navbar-buscador buscador--GtdMovil" type="button" aria-label="buscador" aria-labelledby="buscador sitio">
+	<button class="navbar-buscador buscador--GtdMovil" type="button">
 		<div class="buscador-toggle">
 			<div class="buscador">
-				<img data-src="${images_folder}/gtd/iconos/search-solid-blanco.svg"  class="lazyload"  aria-label="iconobuscador" aria-labelledby="icono buscador"/>
+				<img data-src="${images_folder}/gtd/iconos/search-solid-blanco.svg"  class="lazyload"/>
 			</div>
 			<div class="buscadorCerrar">
-				<img data-src="${images_folder}/gtd/iconos/cerrar.png"  class="lazyload" aria-label="cerrar" aria-labelledby="icono cerrar" />
+				<img data-src="${images_folder}/gtd/iconos/cerrar.png"  class="lazyload"/>
 			</div>
 		</div>
 	</button>
-	<button class="navbar-toggler-gtd collapsed" type="button" aria-label="navbar toggler" aria-labelledby="boton menu">
+	<button class="navbar-toggler-gtd collapsed" type="button">
 		<div class="hamburger-toggle-gtd">
 		<div class="hamburger">
 			<span></span>

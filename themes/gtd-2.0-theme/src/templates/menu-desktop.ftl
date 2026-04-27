@@ -3,14 +3,14 @@
 		<#if show_logo_menu>
 			<div class="barra_navegacion__logoMovil movil_footer">
 				<a href="${site_default_url}">
-					<img class="lazyload" data-src="${header_movil_logotipos_base}" alt="logo movil" />
+					<img class="lazyload" data-src="${header_movil_logotipos_base}" alt="${logo_description}" />
 				</a>
 			</div>
 		</#if>
-		<button class="navbar-buscador buscador--Gtd" type="button" aria-label="buscador" aria-labelledby="buscador">
+		<button class="navbar-buscador buscador--Gtd" type="button">
 			<div class="buscador-toggle">
 				<div class="buscador">
-					<img class="lazyload" data-src="${images_folder}/gtd/iconos/search-solid-blanco.svg" aria-labelledby="icono buscador" />
+					<img class="lazyload" data-src="${images_folder}/gtd/iconos/search-solid-blanco.svg" />
 				</div>
 			</div>
 		</button>
@@ -24,14 +24,14 @@
 		<#if show_logo_menu>
 			<div class="barra_navegacion__logoMovil movil_footer">
 				<a href="${site_default_url}">
-					<img class="lazyload" data-src="${header_movil_logotipos_base}" alt="logo escritorio" />
+					<img class="lazyload" data-src="${header_movil_logotipos_base}" alt="${logo_description}" />
 				</a>
 			</div>
 		</#if>
-		<button class="navbar-buscador buscador--Gtd" type="button" aria-label="buscador" aria-labelledby="buscador">
+		<button class="navbar-buscador buscador--Gtd" type="button">
 			<div class="buscador-toggle">
 				<div class="buscador">
-					<img class="lazyload" data-src="${images_folder}/gtd/iconos/search-solid-blanco.svg" aria-labelledby="icono buscador" />
+					<img class="lazyload" data-src="${images_folder}/gtd/iconos/search-solid-blanco.svg" />
 				</div>
 			</div>
 		</button>
@@ -93,11 +93,11 @@
 
 																	<#if promocionPagina != "">
 																		<li class="${nav_child2_css_class}" id="layout_${nav_child2.getLayoutId()}" role="presentation">
-																			<a aria-labelledby="layout_${nav_child2.getLayoutId()}" href="${nav_child2.getURL()}" ${nav_child2.getTarget()} >${nav_child2.getName()} <span class="tag tag-terciario rojo ml-2">${promocionPagina}</span></a>
+																			<a aria-labelledby="layout_${nav_child2.getLayoutId()}" href="${nav_child2.getURL()}" ${nav_child2.getTarget()} data-senna-off="true">${nav_child2.getName()} <span class="tag tag-terciario rojo ml-2">${promocionPagina}</span></a>
 																		</li>
 																	<#else>
 																		<li class="${nav_child2_css_class}" id="layout_${nav_child2.getLayoutId()}" role="presentation">
-																			<a aria-labelledby="layout_${nav_child2.getLayoutId()}" href="${nav_child2.getURL()}" ${nav_child2.getTarget()} >${nav_child2.getName()} </a>
+																			<a aria-labelledby="layout_${nav_child2.getLayoutId()}" href="${nav_child2.getURL()}" ${nav_child2.getTarget()} data-senna-off="true">${nav_child2.getName()} </a>
 																		</li>
 																	</#if>
 

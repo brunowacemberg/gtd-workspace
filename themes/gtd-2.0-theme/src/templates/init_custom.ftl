@@ -22,3 +22,9 @@ This file allows you to override and define new FreeMarker variables.
 <#assign footer_callcenter_mayorista = getterUtil.getString(theme_settings["footer-callcenter-mayorista"])>
 <#assign footer_redes_sociales_mayorista = getterUtil.getString(theme_settings["footer-redes-sociales-mayorista"])>
 <#assign header_movil_logotipos_mayorista = getterUtil.getString(theme_settings["movil-logotipo-mayorista"])>
+<#--  MODAL ACEPTACION COOKIE  -->
+<#assign show_modal_cookie = getterUtil.getBoolean(theme_settings["show-modal-cookie"])>
+<#--  MODAL OCULTAR EFECTO LABEL FORMULARIOS  -->
+<#assign ocultar_efecto_label = getterUtil.getBoolean(theme_settings["ocultar-efecto-label"])>
+<#--  JS EN PÁGINAS  -->
+<#assign custom_footer_script = getterUtil.getString(theme_settings["custom-footer-script"])>

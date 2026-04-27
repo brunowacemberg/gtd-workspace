@@ -43,7 +43,7 @@
                           <h6> <span> ${nav_child3.getName()}</span> </h6>
                             <ul class="content--desplegable">
                               <#list nav_child3.getChildren() as nav_child4>
-                                <li><a href="${nav_child4.getURL()}">${nav_child4.getName()}</a></li>
+                                <li><a href="${nav_child4.getURL()}" data-senna-off="true">${nav_child4.getName()}</a></li>
                               </#list>
                             </ul>
                         </div>
@@ -66,7 +66,7 @@
                           <h6><span>${nav_child3.getName()}</span> </h6>
                             <ul class="content--desplegable">
                               <#list nav_child3.getChildren() as nav_child4>
-                                <li><a href="${nav_child4.getURL()}">${nav_child4.getName()}</a></li>
+                                <li><a href="${nav_child4.getURL()}" data-senna-off="true">${nav_child4.getName()}</a></li>
                               </#list>
                             </ul>
                         </div>
@@ -90,7 +90,7 @@
                           <h6><span>${nav_child3.getName()}</span></h6>
                             <ul class="content--desplegable">
                               <#list nav_child3.getChildren() as nav_child4>
-                                <li><a href="${nav_child4.getURL()}">${nav_child4.getName()}</a></li>
+                                <li><a href="${nav_child4.getURL()}" data-senna-off="true">${nav_child4.getName()}</a></li>
                               </#list>
                             </ul>
                         </div>
@@ -153,7 +153,7 @@
                           <h6>${nav_child3.getName()}</h6>
                             <ul>
                               <#list nav_child3.getChildren() as nav_child4>
-                                <li><a href="${nav_child4.getURL()}">${nav_child4.getName()}</a></li>
+                                <li><a href="${nav_child4.getURL()}" data-senna-off="true">${nav_child4.getName()}</a></li>
                               </#list>
                             </ul>
                         </#list>
@@ -174,7 +174,7 @@
                           <h6>${nav_child3.getName()}</h6>
                             <ul>
                               <#list nav_child3.getChildren() as nav_child4>
-                                <li><a href="${nav_child4.getURL()}">${nav_child4.getName()}</a></li>
+                                <li><a href="${nav_child4.getURL()}" data-senna-off="true">${nav_child4.getName()}</a></li>
                               </#list>
                             </ul>
                         </#list>
@@ -196,7 +196,7 @@
                           <h6>${nav_child3.getName()}</h6>
                             <ul>
                               <#list nav_child3.getChildren() as nav_child4>
-                                <li><a href="${nav_child4.getURL()}">${nav_child4.getName()}</a></li>
+                                <li><a href="${nav_child4.getURL()}" data-senna-off="true">${nav_child4.getName()}</a></li>
                               </#list>
                             </ul>
                         </#list>

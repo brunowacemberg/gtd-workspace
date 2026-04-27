@@ -44,7 +44,8 @@ label.ddm-field-preset {
 
 input[type="text"],
 input[type="password"],
-input[type="email"] {
+input[type="email"],
+input[type="tel"] {
     font-family: 'Source Sans Pro', sans-serif;
     border-radius: 0 12px 0 12px;
     background: #eef2f9;
@@ -624,3 +625,4 @@ div.active.ddm-form-page.lfr-ddm-form-page>span {
 .ddm-field-preset-container + span {
     display: none;
 }
+

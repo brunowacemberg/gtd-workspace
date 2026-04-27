@@ -6,6 +6,10 @@
 
 'use strict';
 
+if (typeof globalThis === 'undefined') {
+    global.globalThis = global;
+}
+
 const gulp = require('gulp');
 const cleanCSS = require('gulp-clean-css');
 const concat = require('gulp-concat');
@@ -54,7 +58,11 @@ liferayThemeTasks.registerTasks({
     gulp,
     hookFn: function (gulp) {
         gulp.hook('before:build:src', function (done) {
-            return gulp.series('minify:build:assets', 'build:src:bundle')(done);
+            return gulp.series('build:src:bundle')(done);
+        });
+
+        gulp.hook('before:build:war', function (done) {
+            return gulp.series('minify:build:assets')(done);
         });
     }
 });

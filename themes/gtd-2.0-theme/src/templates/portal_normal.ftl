@@ -10,8 +10,8 @@
 
 	<meta content="initial-scale=1.0, width=device-width height=device-height,
                       width=device-width, initial-scale=1.0,
-                      minimum-scale=1.0, maximum-scale=5.0,
-                      user-scalable=yes, target-densitydpi=device-dpi" name="viewport" />
+                      minimum-scale=1.0, maximum-scale=1.0,
+                      user-scalable=no, target-densitydpi=device-dpi" name="viewport" />
 
 	<@liferay_util["include"] page=top_head_include />
 	<!--<link rel="stylesheet" href="${themeDisplay.getPathThemeRoot()}/assets/css/main.scss">-->
@@ -36,7 +36,12 @@
 	<script src="${themeDisplay.getPathThemeRoot()}/js/dist/bundle.js"></script>
 </head>
 
-<body class="${css_class} ${site_name?lower_case} ${layout_friendly_url?lower_case?split('/')?join('gtd')} ${layout_friendly_url?lower_case?split('/')?join(' ')}">
+<body class="${css_class} 
+            ${site_name?lower_case} 
+            ${layout_friendly_url?lower_case?split('/')?join('gtd')} 
+            ${layout_friendly_url?lower_case?split('/')?join(' ')} 
+            ${ocultar_efecto_label?string('ocultar-efecto-label', '')}">
+
 ${google_tag_manager_body_script}
 <!-- <@liferay_ui["quick-access"] contentId="#main-content" /> -->
 
@@ -50,7 +55,8 @@ ${google_tag_manager_body_script}
 </a>  -->
 
 <div class="container-fluid" id="wrapper">
-	<#include "${full_templates_path}/header.ftl" />
+	<#include "${full_templates_path}/header-mobile.ftl" />
+	<#include "${full_templates_path}/header-desktop.ftl" />
 	<#if show_landing_page>
 	<#else>
 	<div class="Buscador--GTD">
@@ -76,11 +82,24 @@ ${google_tag_manager_body_script}
 		</#if>
 	</section>
 
+	<#if show_modal_cookie>
+		<div class="row mx-0">
+			<#assign preferences = freeMarkerPortletPreferences.getPreferences("portletSetupPortletDecoratorId", "barebone")>
+			<@liferay_portlet["runtime"]
+			defaultPreferences="${preferences}"
+			portletProviderAction=portletProviderAction.VIEW
+			instanceId="c0nT5cTu2"
+			portletName="cl_vsoft_gtd_cookie_CookiePortlet" />
+		</div>
+	</#if>
 	<footer id="footer" role="contentinfo">
 		<#include "${full_templates_path}/footer-init.ftl" />
 		<#--  <p class="powered-by">
 			<@liferay.language key="powered-by" /> <a href="http://www.liferay.com" rel="external">Liferay</a>
 		</p>  -->
+		<#if custom_footer_script?has_content>
+			${custom_footer_script}
+		</#if>
 	</footer>
 
 </div>

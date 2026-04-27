@@ -6,6 +6,7 @@
 @import 'liferay-font-awesome/scss/font-awesome';
 @import 'liferay-font-awesome/scss/glyphicons';
 @import "./colores.scss";
+@import "./basic-card";
 
 /* endinject */
 
@@ -50,9 +51,4 @@ body {
             }
         }
     }
-}
-
-// Fix liferay modal width
-.applications-menu-modal .modal-full {
-    max-width: none !important;
 }
