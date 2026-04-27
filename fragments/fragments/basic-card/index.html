@@ -1,0 +1,34 @@
+[#assign altVersionClass = (configuration.altVersion)
+                                ?then("gtd-basic-card--alt-version", "") /]
+[#assign darkModeClass = (configuration.enableDarkMode != null && configuration.enableDarkMode != "no")
+                                ?then((configuration.enableDarkMode == "yes-mobile")?then("gtd-basic-card--dark-mobile", "gtd-basic-card--dark") : "", "") /]
+
+<div class="gtd-basic-card ${altVersionClass} ${darkModeClass}">
+
+    <div class="gtd-basic-card__header [#if configuration.altVersion]flex-lg-row[/#if]">
+        <div class="gtd-basic-card__icon">
+            <img src="#" alt="Icon" data-lfr-editable-id="icon" data-lfr-editable-type="image">
+        </div>
+        <div>
+            <h3 class="gtd-basic-card__title" data-lfr-editable-id="title" data-lfr-editable-type="text">Paga tu cuenta</h3>
+            [#if configuration.altVersion]
+                <div class="gtd-basic-card__subtitle w-100 d-none d-lg-block" data-lfr-editable-id="subtitle" data-lfr-editable-type="text">Solo con tu RUT</div>
+            [/#if]
+        </div>
+    </div>
+
+    [#if !configuration.altVersion]
+        <div class="gtd-basic-card__body" data-lfr-editable-id="description" data-lfr-editable-type="text">
+            Compara nuestros planes y elige el mejor para ti.
+        </div>
+    [/#if]
+
+    <div class="gtd-basic-card__footer ${(configuration.altVersion)?then("d-none d-lg-block", "")}">
+        [#if configuration.isWithinLink]
+            <div class="gtd-basic-card__action" data-lfr-editable-id="actionText" data-lfr-editable-type="text">Ver más</div>
+        [#else]
+            <a href="#" class="gtd-basic-card__action" data-lfr-editable-id="actionLink" data-lfr-editable-type="link">Ver más</a>
+        [/#if]
+    </div>
+
+</div>

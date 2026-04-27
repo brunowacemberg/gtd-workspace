@@ -1,0 +1,46 @@
+{
+   "fieldSets": [
+      {
+         "fields": [
+            {
+               "name": "altVersion",
+               "label": "Alternative Version",
+               "type": "checkbox",
+               "defaultValue": false
+            },
+
+            {
+               "name": "enableDarkMode",
+               "label": "Dark Mode",
+               "description": "Enable dark mode for the card",
+               "type": "select",
+               "dataType": "string",
+               "typeOptions": {
+                  "validValues": [
+                     {
+                        "label": "Yes",
+                        "value": "yes"
+                     },
+                     {
+                        "label": "Yes (mobile only)",
+                        "value": "yes-mobile"
+                     },
+                     {
+                        "label": "No",
+                        "value": "no"
+                     }
+                  ]
+               },
+               "defaultValue": "no"
+            },
+            {
+               "name": "isWithinLink",
+               "label": "Is Within Link",
+               "description": "Check if the card is within a link (a container fragment that has a link)",
+               "type": "checkbox",
+               "defaultValue": false
+            }
+         ]
+      }
+   ]
+}
