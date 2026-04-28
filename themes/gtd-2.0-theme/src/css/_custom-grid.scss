@@ -1,0 +1,107 @@
+.gtd-custom-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+}
+
+.gtd-custom-grid--cols-1 {
+	--gtd-grid-columns: 1;
+}
+
+.gtd-custom-grid--cols-2 {
+	--gtd-grid-columns: 2;
+}
+
+.gtd-custom-grid--cols-3 {
+	--gtd-grid-columns: 3;
+}
+
+.gtd-custom-grid--cols-4 {
+	--gtd-grid-columns: 4;
+}
+
+.gtd-custom-grid--cols-5 {
+	--gtd-grid-columns: 5;
+}
+
+.gtd-custom-grid--cols-6 {
+	--gtd-grid-columns: 6;
+}
+
+.gtd-custom-grid--cols-7 {
+	--gtd-grid-columns: 7;
+}
+
+.gtd-custom-grid--cols-8 {
+	--gtd-grid-columns: 8;
+}
+
+.gtd-custom-grid--mobile-cols-1 {
+	--gtd-grid-mobile-columns: 1;
+}
+
+.gtd-custom-grid--mobile-cols-2 {
+	--gtd-grid-mobile-columns: 2;
+}
+
+.gtd-custom-grid--with-gap {
+	gap: 1rem;
+}
+
+.gtd-custom-grid--no-gap {
+	gap: 0;
+}
+
+.gtd-custom-grid__column {
+	min-width: 0;
+}
+
+.gtd-custom-grid--stretch .gtd-custom-grid__column,
+.gtd-custom-grid--stretch .gtd-custom-grid__column > lfr-drop-zone {
+	height: 100%;
+}
+
+.gtd-custom-grid--desktop-default {
+	grid-template-columns: repeat(var(--gtd-grid-columns), minmax(0, 1fr));
+}
+
+@media (min-width: 576px) {
+	.gtd-custom-grid--mobile-sm {
+		grid-template-columns: repeat(var(--gtd-grid-mobile-columns), minmax(0, 1fr));
+	}
+
+	.gtd-custom-grid--desktop-sm {
+		grid-template-columns: repeat(var(--gtd-grid-columns), minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 768px) {
+	.gtd-custom-grid--mobile-md {
+		grid-template-columns: repeat(var(--gtd-grid-mobile-columns), minmax(0, 1fr));
+	}
+
+	.gtd-custom-grid--desktop-md {
+		grid-template-columns: repeat(var(--gtd-grid-columns), minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 992px) {
+	.gtd-custom-grid--mobile-lg {
+		grid-template-columns: repeat(var(--gtd-grid-mobile-columns), minmax(0, 1fr));
+	}
+
+	.gtd-custom-grid--desktop-lg {
+		grid-template-columns: repeat(var(--gtd-grid-columns), minmax(0, 1fr));
+	}
+}
+
+.gtd-custom-grid--stretch .gtd-custom-grid__column > div, 
+.gtd-custom-grid--stretch .gtd-custom-grid__column > div > div, 
+.gtd-custom-grid--stretch .gtd-custom-grid__column > div > div > div ,
+.gtd-custom-grid--stretch .gtd-custom-grid__column > div > div > div > div,
+
+.gtd-custom-grid--stretch .gtd-custom-grid__column > div > a, 
+.gtd-custom-grid--stretch .gtd-custom-grid__column > div > a > div ,
+.gtd-custom-grid--stretch .gtd-custom-grid__column > div > a > div > div > div > div
+{
+    height: 100%;
+}

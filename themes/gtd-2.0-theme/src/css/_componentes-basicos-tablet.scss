@@ -372,212 +372,212 @@ margin: 20px 0;*/
     CARD TERCIARIA
 
     */
-    // .card-terciaria {
-    //     background-color: $blanco;
-    //     border-radius: 0px 24px;
-    //     display: flex;
-    //     flex-direction: row;
-    //     flex-wrap: wrap;
-    //     justify-content: center;
-    //     padding-left: 0;
-    //     padding-right: 0;
-    //     .card-terciaria__contenido {
-    //         background-color: $blanco;
-    //         padding: 16px 24px 24px 24px;
-    //         border-radius: 0px 24px;
-    //         width: 100%;
-    //         .card-terciaria__contenido__texto {
-    //             h4 {
-    //                 margin-bottom: 15px;
-    //             }
-    //             h5 {
-    //                 margin-bottom: 10px;
-    //             }
-    //             p {
-    //                 margin-bottom: 20px;
-    //             }
-    //         }
-    //         div {
-    //             .boton-terciario {
-    //                 color: $principal__azul-oscuro;
-    //             }
-    //             .boton-flecha {
-    //                 position: relative;
-    //                 .icono-flecha-derecha {
-    //                     border-top: solid 2px $principal__azul-oscuro;
-    //                     border-right: solid 2px $principal__azul-oscuro;
-    //                     width: 8px;
-    //                     height: 8px;
-    //                     transform: rotate(45deg);
-    //                     position: absolute;
-    //                     right: 31px;
-    //                     bottom: 15px;
-    //                 }
-    //             }
-    //             &:hover {
-    //                 a {
-    //                     color: $blanco;
-    //                 }
-    //                 .boton-flecha {
-    //                     .icono-flecha-derecha {
-    //                         border-top: solid 2px $blanco;
-    //                         border-right: solid 2px $blanco;
-    //                     }
-    //                 }
-    //             }
-    //         }
-    //     }
-    //     &.aling-left {
-    //         justify-content: center;
-    //         margin: 1.5rem 0;
-    //         display: flex;
-    //         flex-direction: column;
-    //         .card-terciaria__icono {
-    //             height: 63px;
-    //             padding: 12px 16px;
-    //             img {
-    //                 width: 40px;
-    //                 height: 40px;
-    //             }
-    //         }
-    //         .card-terciaria__contenido {
-    //             width: 100%;
-    //             padding: 0 10px;
-    //             display: flex;
-    //             justify-content: center;
-    //             .card-terciaria__contenido__texto {
-    //                 display: flex;
-    //                 justify-content: center;
-    //                 text-align: center;
-    //                 min-height: 63px;
-    //                 align-items: center;
-    //                 h5 {
-    //                     font-size: 14px;
-    //                     margin-top: -9px;
-    //                     font-size: 18px;
-    //                     font-weight: bold;
-    //                 }
-    //                 p {
-    //                     display: none;
-    //                 }
-    //             }
-    //         }
-    //         .card-terciaria__links {
-    //             .boton-terciario {
-    //                 display: flex;
-    //             }
-    //         }
-    //         &.links {
-    //             margin: 1rem 0;
-    //             .card-terciaria__icono {
-    //                 height: 12vh;
-    //             }
-    //             .card-terciaria__contenido {
-    //                 height: auto;
-    //                 .card-terciaria__contenido__texto {
-    //                     flex-direction: column;
-    //                     align-items: initial;
-    //                     .card-terciaria__contenido__texto-links {
-    //                         a {
-    //                             p {
-    //                                 display: flex;
-    //                                 margin-bottom: 0;
-    //                             }
-    //                         }
-    //                         .boton-flecha {
-    //                             .icono-flecha-derecha {
-    //                                 right: 0px;
-    //                                 top: -12px;
+    .card-terciaria {
+        background-color: $blanco;
+        border-radius: 0px 24px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-left: 0;
+        padding-right: 0;
+        .card-terciaria__contenido {
+            background-color: $blanco;
+            padding: 16px 24px 24px 24px;
+            border-radius: 0px 24px;
+            width: 100%;
+            .card-terciaria__contenido__texto {
+                h4 {
+                    margin-bottom: 15px;
+                }
+                h5 {
+                    margin-bottom: 10px;
+                }
+                p {
+                    margin-bottom: 20px;
+                }
+            }
+            div {
+                .boton-terciario {
+                    color: $principal__azul-oscuro;
+                }
+                .boton-flecha {
+                    position: relative;
+                    .icono-flecha-derecha {
+                        border-top: solid 2px $principal__azul-oscuro;
+                        border-right: solid 2px $principal__azul-oscuro;
+                        width: 8px;
+                        height: 8px;
+                        transform: rotate(45deg);
+                        position: absolute;
+                        right: 31px;
+                        bottom: 15px;
+                    }
+                }
+                &:hover {
+                    a {
+                        color: $blanco;
+                    }
+                    .boton-flecha {
+                        .icono-flecha-derecha {
+                            border-top: solid 2px $blanco;
+                            border-right: solid 2px $blanco;
+                        }
+                    }
+                }
+            }
+        }
+        &.aling-left {
+            justify-content: center;
+            margin: 1.5rem 0;
+            display: flex;
+            flex-direction: column;
+            .card-terciaria__icono {
+                height: 63px;
+                padding: 12px 16px;
+                img {
+                    width: 40px;
+                    height: 40px;
+                }
+            }
+            .card-terciaria__contenido {
+                width: 100%;
+                padding: 0 10px;
+                display: flex;
+                justify-content: center;
+                .card-terciaria__contenido__texto {
+                    display: flex;
+                    justify-content: center;
+                    text-align: center;
+                    min-height: 63px;
+                    align-items: center;
+                    h5 {
+                        font-size: 14px;
+                        margin-top: -9px;
+                        font-size: 18px;
+                        font-weight: bold;
+                    }
+                    p {
+                        display: none;
+                    }
+                }
+            }
+            .card-terciaria__links {
+                .boton-terciario {
+                    display: flex;
+                }
+            }
+            &.links {
+                margin: 1rem 0;
+                .card-terciaria__icono {
+                    height: 12vh;
+                }
+                .card-terciaria__contenido {
+                    height: auto;
+                    .card-terciaria__contenido__texto {
+                        flex-direction: column;
+                        align-items: initial;
+                        .card-terciaria__contenido__texto-links {
+                            a {
+                                p {
+                                    display: flex;
+                                    margin-bottom: 0;
+                                }
+                            }
+                            .boton-flecha {
+                                .icono-flecha-derecha {
+                                    right: 0px;
+                                    top: -12px;
 
-    //                             }
-    //                         }
-    //                     }
-    //                 }
-    //             }
-    //         }
-    //         &.azul-tabs {
-    //             .card-terciaria__contenido {
-    //                 width: 100%;
-    //                 .card-terciaria__contenido__texto {
-    //                     text-align: center;
-    //                 }
-    //             }
-    //         }
-    //     }
-    //     &.variacion-color {
-    //         border-radius: 0 24px;
-    //         .card-terciaria__icono {
-    //             img {
-    //                 width: 52px;
-    //                 height: 52px;
-    //             }
-    //         }
-    //         .card-terciaria__contenido {
-    //             display: none;
-    //         }
-    //         .card-terciaria__links {
-    //             background-color: $opaca-brillante__azul-claro2;
-    //             border-radius: 0 0 0 24px;
-    //             .boton-terciario {
-    //                 background-color: $blanco;
-    //                 padding: 6px 20px;
-    //                 p {
-    //                     font-size: 0.9rem;
-    //                 }
-    //                 .boton-flecha {
-    //                     display: none;
-    //                 }
-    //             }
-    //         }
-    //     }
-    //     &.variacion-color-vertical-minima {
-    //         display: flex;
-    //         flex-direction: column;
-    //         height: auto;
-    //         .card-terciaria__icono {
-    //             width: 100%;
-    //             img {
-    //                 height: 12vw;
-    //                 width: 12vw;
-    //             }
-    //         }
-    //         .card-terciaria__contenido {
-    //             width: 100%;
-    //             padding: 10px;
-    //             display: flex;
-    //             justify-content: center;
-    //             height: auto;
-    //             .card-terciaria__contenido__texto {
-    //                 display: flex;
-    //                 text-align: center;
-    //                 align-items: center;
-    //                 align-content: center;
-    //                 flex-direction: column;
-    //                 padding: 10px;
-    //                 h5 {
-    //                     margin-bottom: 17px;
-    //                     font-weight: 600;
-    //                     margin-bottom: 15px;
-    //                 }
-    //                 p {
-    //                     display: flex;
-    //                     margin-bottom: 0;
-    //                 }
-    //             }
-    //         }
-    //         &.doble-color {
-    //             margin: 1rem 0;
-    //             .card-terciaria__contenido__color {
-    //                 width: 100%;
-    //                 .card-terciaria__contenido__texto__color {
-    //                     font-size: 0.8rem;
-    //                     min-height: 24rem;
-    //                 }
-    //             }
-    //         }
-    //     }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            &.azul-tabs {
+                .card-terciaria__contenido {
+                    width: 100%;
+                    .card-terciaria__contenido__texto {
+                        text-align: center;
+                    }
+                }
+            }
+        }
+        &.variacion-color {
+            border-radius: 0 24px;
+            .card-terciaria__icono {
+                img {
+                    width: 52px;
+                    height: 52px;
+                }
+            }
+            .card-terciaria__contenido {
+                display: none;
+            }
+            .card-terciaria__links {
+                background-color: $opaca-brillante__azul-claro2;
+                border-radius: 0 0 0 24px;
+                .boton-terciario {
+                    background-color: $blanco;
+                    padding: 6px 20px;
+                    p {
+                        font-size: 0.9rem;
+                    }
+                    .boton-flecha {
+                        display: none;
+                    }
+                }
+            }
+        }
+        &.variacion-color-vertical-minima {
+            display: flex;
+            flex-direction: column;
+            height: auto;
+            .card-terciaria__icono {
+                width: 100%;
+                img {
+                    height: 12vw;
+                    width: 12vw;
+                }
+            }
+            .card-terciaria__contenido {
+                width: 100%;
+                padding: 10px;
+                display: flex;
+                justify-content: center;
+                height: auto;
+                .card-terciaria__contenido__texto {
+                    display: flex;
+                    text-align: center;
+                    align-items: center;
+                    align-content: center;
+                    flex-direction: column;
+                    padding: 10px;
+                    h5 {
+                        margin-bottom: 17px;
+                        font-weight: 600;
+                        margin-bottom: 15px;
+                    }
+                    p {
+                        display: flex;
+                        margin-bottom: 0;
+                    }
+                }
+            }
+            &.doble-color {
+                margin: 1rem 0;
+                .card-terciaria__contenido__color {
+                    width: 100%;
+                    .card-terciaria__contenido__texto__color {
+                        font-size: 0.8rem;
+                        min-height: 24rem;
+                    }
+                }
+            }
+        }
 
-    // }
+    }
     /*
 
     BANNER TABLET

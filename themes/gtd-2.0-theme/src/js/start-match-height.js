@@ -22,5 +22,6 @@ function resize_cards(){
 
 		$(".card-terciaria .card-terciaria__contenido").matchHeight();
 		$(".card-secundaria .card-secundaria__contenido .card-secundaria__texto").matchHeight();
+		$(".gtd-card-basico").matchHeight();
 	}
 }

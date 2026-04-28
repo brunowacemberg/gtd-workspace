@@ -3,6 +3,10 @@
     box-shadow: 0 .5rem 1rem rgba(0,0,0,0.15) !important;
     border-radius: 0 1.5rem 0 1.5rem;
     background: #ffffff;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-flow: column;
 }
 
 .gtd-basic-card__header {
@@ -77,6 +81,7 @@
 }
 
 .gtd-basic-card__footer {
+    margin-top: auto;
     // padding: 0.75rem;
     padding: 1.5rem;
 
@@ -101,7 +106,7 @@
     align-items: center;
     font-weight: 500;
     font-size: 1rem;
-    
+
     padding: 0 1.5rem;
     min-height: 2.5rem;
     border-radius: calc(infinity * 1px);
