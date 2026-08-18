@@ -1,3 +1,0 @@
-# vs-gtd-cotizador
-
-Cotizador
