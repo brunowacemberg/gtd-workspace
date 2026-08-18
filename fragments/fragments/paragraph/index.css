@@ -1,0 +1,7 @@
+.gtd-paragraph p {
+	margin: 0;
+}
+
+.gtd-paragraph p + p {
+	margin-top: 1em;
+}

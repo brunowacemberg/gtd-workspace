@@ -16,6 +16,18 @@
     @import "media-query";
 }
 
+
+#wrapper {
+@import "./basic-card";
+@import "./custom-grid";
+@import "./custom-button";
+@import "./text";
+@import "./custom-modal";
+}
+
+
+
+
 #wrapper {
     padding: 0;
     margin: 0;
@@ -222,8 +234,13 @@ body {
 /* FIN MODAL COOKIES */
 
 
-body.mobile {
+body:not(.has-edit-mode-menu, .has-control-menu).mobile {
     margin-top: 67px;
+}
+
+body.sticky-header:not(.has-edit-mode-menu) #wrapper .nav-sticky {
+    position: relative;
+    z-index: 1;
 }
 
 body.ocultar-efecto-label label.ddm-label {
@@ -260,4 +277,8 @@ body.ocultar-efecto-label [data-field-name="Campo62191188"] .ddm-label {
 .ocultar-efecto-label .liferay-ddm-form-field-document-library .clear-button.btn.btn-monospaced.btn-secondary {
   right: 6.9rem;
   top: 1.8rem;
+}
+
+.applications-menu-modal .modal-dialog {
+    max-width: 100%;
 }

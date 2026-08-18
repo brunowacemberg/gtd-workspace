@@ -1,0 +1,50 @@
+[#assign reverseClass = (configuration.reverseLayout)?then("gtd-banner--reverse", "") /]
+
+<div class="gtd-banner ${reverseClass}">
+
+	<div class="gtd-banner__image-panel">
+		<img
+			class="gtd-banner__product-img"
+			src=""
+			alt="Banner Image"
+			data-lfr-editable-id="bannerImage"
+			data-lfr-editable-type="image"
+		>
+	</div>
+
+	<div class="gtd-banner__content">
+
+        [#if configuration.contentDropzone]
+            <lfr-drop-zone
+                drop-zone-id="contentDropzone"
+                allowed-fragments="*"
+                empty-message="Arrastra y suelta un fragmento aquí"
+            />  
+        [#else]
+            <h2 class="gtd-banner__title" data-lfr-editable-id="bannerTitle" data-lfr-editable-type="rich-text">
+                La era del Wi-Fi 7 ha comenzado
+            </h2>
+            <div class="gtd-banner__subtitle" data-lfr-editable-id="bannerSubtitle" data-lfr-editable-type="rich-text">
+                <p>¡Internet como nunca antes! más estabilidad, más velocidad, más cobertura.</p>
+            </div>
+
+            <div>
+                <a href="#" class="gtd-custom-button gtd-custom-button--md" id="gtd-custom-button-instance-${fragmentEntryLinkNamespace}" data-lfr-editable-id="bannerButton" data-lfr-editable-type="link">
+                    Ver más
+                </a>
+                <script>
+                    (function() {
+                        const el = document.querySelector("body:not(.has-edit-mode-menu) #gtd-custom-button-instance-${fragmentEntryLinkNamespace}");
+                        el.innerHTML = "<span>" + el.innerHTML + "</span>";
+                    }())
+                </script>
+            </div>
+
+        [/#if]
+
+	</div>
+
+</div>
+
+
+

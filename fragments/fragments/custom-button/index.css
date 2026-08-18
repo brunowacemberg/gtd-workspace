@@ -1,0 +1,3 @@
+body.has-edit-mode-menu .gtd-custom-button:hover::before {
+    width: 56px !important;
+}

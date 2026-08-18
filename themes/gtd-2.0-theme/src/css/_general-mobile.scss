@@ -1,5 +1,6 @@
 @media screen and (max-width: 768px) {
-    #wrapper {
+    #wrapper *:not[class*="gtd-"] {
+
         h1 {
             font-family: "montserrat";
             font-size: 32px;

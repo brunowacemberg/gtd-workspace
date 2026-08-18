@@ -4,7 +4,7 @@
          "fields": [
             {
                "name": "altVersion",
-               "label": "Alternative Version",
+               "label": "Versión alternativa",
                "type": "checkbox",
                "defaultValue": false
             },
@@ -12,7 +12,7 @@
             {
                "name": "enableDarkMode",
                "label": "Dark Mode",
-               "description": "Enable dark mode for the card",
+               "description": "Aplica estilos de modo oscuro al fragmento.",
                "type": "select",
                "dataType": "string",
                "typeOptions": {
@@ -35,8 +35,8 @@
             },
             {
                "name": "isWithinLink",
-               "label": "Is Within Link",
-               "description": "Check if the card is within a link (a container fragment that has a link)",
+               "label": "¿Está dentro de un enlace?",
+               "description": "Verifica si la tarjeta está dentro de un enlace (un fragmento contenedor que tiene un enlace)",
                "type": "checkbox",
                "defaultValue": false
             }

@@ -1,0 +1,75 @@
+[#assign fragmentMode = configuration.mode!"toggler" /]
+[#assign modalId = configuration.modalId!"gtd-modal" /]
+[#assign togglerMode = configuration.togglerMode!"button" /]
+[#assign hideTitle = configuration.hideTitle?? && configuration.hideTitle /]
+[#assign isEditMode = viewMode?? && viewMode == "edit" /]
+
+[#if fragmentMode == "content"]
+	<div
+		class="gtd-modal"
+		data-gtd-modal-id="${modalId}"
+		id="gtd-modal-${fragmentEntryLinkNamespace}"
+		role="dialog"
+		aria-modal="true"
+		[#if hideTitle]aria-label="Modal"[#else]aria-labelledby="gtd-modal-title-${fragmentEntryLinkNamespace}"[/#if]
+	>
+		<div class="gtd-modal__backdrop" data-gtd-modal-close></div>
+
+		<div class="gtd-modal__panel">
+			<button class="gtd-modal__close" type="button" aria-label="Cerrar modal" data-gtd-modal-close>
+				<span aria-hidden="true">&times;</span>
+			</button>
+
+			[#if !hideTitle]
+				<h2
+					class="gtd-modal__title"
+					data-lfr-editable-id="modalTitle"
+					data-lfr-editable-type="text"
+					id="gtd-modal-title-${fragmentEntryLinkNamespace}"
+				>
+					Titulo del modal
+				</h2>
+			[/#if]
+
+			<div class="gtd-modal__body">
+				<lfr-drop-zone
+					drop-zone-id="modalContent"
+					allowed-fragments="*"
+					empty-message="Arrastra y suelta contenido aqui"
+				/>
+			</div>
+		</div>
+	</div>
+[#else]
+	[#if togglerMode == "whole-area"]
+		<div
+			class="gtd-modal-toggler gtd-modal-toggler--whole-area"
+			[#if !isEditMode]role="button" tabindex="0" data-gtd-modal-target="${modalId}"[/#if]
+		>
+			<lfr-drop-zone
+				drop-zone-id="togglerContent"
+				allowed-fragments="*"
+				empty-message="Arrastra y suelta el contenido del area aqui"
+			/>
+		</div>
+	[#else]
+		<a
+			href="#"
+			class="gtd-modal-toggler gtd-modal-toggler--link"
+			data-gtd-modal-target="${modalId}"
+			data-lfr-editable-id="modalLink"
+			data-lfr-editable-type="link"
+			id="gtd-custom-button-instance-${fragmentEntryLinkNamespace}"
+		>
+			Ver mas
+		</a>
+
+		<script>
+			(function() {
+				const el = document.querySelector("body:not(.has-edit-mode-menu) #gtd-custom-button-instance-${fragmentEntryLinkNamespace}");
+				el && (el.innerHTML = "<span>" + el.innerHTML + "</span>");
+			}())
+		</script>
+		
+	[/#if]
+[/#if]

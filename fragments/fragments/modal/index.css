@@ -1,0 +1,30 @@
+body.has-edit-mode-menu .gtd-modal {
+	display: block;
+	padding: 0;
+	position: static;
+	z-index: auto;
+}
+
+body.has-edit-mode-menu .gtd-modal__backdrop {
+	display: none;
+}
+
+body.has-edit-mode-menu .gtd-modal__panel {
+	box-shadow: none;
+	max-height: none;
+	max-width: none;
+	overflow: visible;
+	width: 100%;
+}
+
+body.has-edit-mode-menu .gtd-modal__close {
+	display: none;
+}
+
+body.has-edit-mode-menu .gtd-modal-toggler--whole-area {
+	cursor: default;
+}
+
+body.has-edit-mode-menu .gtd-nice-button:hover::before {
+	width: 56px !important;
+}

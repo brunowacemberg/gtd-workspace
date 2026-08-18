@@ -1,0 +1,83 @@
+.gtd-custom-button {
+    min-height: 56px; 
+    width: auto;
+    display: inline-flex;
+    color: #214070 !important;
+
+    border-radius: calc(infinity * 1px);
+    background-color: #eef2f9;
+    position: relative;
+    font-weight: bold;
+    font-size: 1rem;
+    line-height: 1.05rem;
+    text-transform: uppercase;
+    padding: 8px 72px 8px 32px;
+    min-width: 230px;
+    overflow: hidden;
+
+    border: 0;
+    justify-content: space-between;
+    align-items: center;
+    transition: all .2s ease-in;
+    text-decoration: none !important;
+
+
+    &::after {
+        content: "";
+        border-top: solid 2px #375d9d;
+        border-right: solid 2px #375d9d;
+        width: .5rem;
+        height: .5rem;
+        transform: rotate(45deg);
+        position: absolute;
+        right: 1.625rem;
+    }
+
+    &::before {
+        content: "";
+     
+        width: 56px;
+        height: 56px;
+        background-color: #dee5f2;
+        position: absolute;
+        right: 0;
+
+        border-radius: 0 48px 48px 48px;
+        transition: .3s ease-in-out;
+    }
+
+
+    &:hover {
+        color: #214070 !important; 
+    }
+    &:hover::before {
+        width: 100%;
+    }
+
+    > span {
+        z-index: 1;
+        position: relative;
+    }
+
+    &--full {
+        width: 100%;
+        flex-grow: 1;
+    }
+    
+}
+
+.gtd-custom-button--dark {
+    color: white !important;
+    background-color: #2b59a7;
+    
+    &::after {
+        border-color:white;
+    }
+
+    &::before {
+        background-color: #214070;
+    }
+    &:hover {
+        color: white !important; 
+    }
+}

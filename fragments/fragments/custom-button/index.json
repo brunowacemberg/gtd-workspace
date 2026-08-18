@@ -1,0 +1,20 @@
+{
+   "fieldSets": [
+      {
+         "fields": [
+            {
+               "name": "enableDarkMode",
+               "label": "Dark Mode",
+               "type": "checkbox",
+               "defaultValue": false
+            },
+            {
+               "name": "fullSize",
+               "label": "Tamaño completo",
+               "type": "checkbox",
+               "defaultValue": false
+            }
+         ]
+      }
+   ]
+}

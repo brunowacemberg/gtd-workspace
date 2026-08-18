@@ -1,0 +1,78 @@
+{
+   "fieldSets": [
+      {
+         "fields": [
+            
+            {
+               "name": "gap",
+               "label": "Espaciado",
+               "type": "checkbox",
+               "defaultValue": true
+            },
+
+            {
+               "name": "numberOfColumns",
+               "label": "Número de columnas",
+               "description": "number-of-columns",
+               "type": "select",
+               "dataType": "int",
+               "typeOptions": {
+                  "validValues": [
+                        {"value": "1"},
+                        {"value": "2"},
+                        {"value": "3"},
+                        {"value": "4"},
+                        {"value": "5"},
+                        {"value": "6"},
+                        {"value": "7"},
+                        {"value": "8"}
+                  ]
+               },
+               "defaultValue": "4"
+            },
+
+            {
+               "name": "columnSize",
+               "label": "Tamaño de columna",
+               "description": "column-size",
+               "type": "select",
+               "dataType": "string",
+               "typeOptions": {
+                  "validValues": [
+                        {"label": "Small", "value": "sm"},
+                        {"label": "Medium", "value": "md"},
+                        {"label": "Large", "value": "lg"},
+                        {"label": "Full", "value": "xl"}
+                  ]
+               },
+               "defaultValue": "sm"
+            },
+
+             {
+               "name": "columnSizeMobile",
+               "label": "Tamaño de columna (solo móvil)",
+               "description": "column-size-mobile",
+               "type": "select",
+               "dataType": "string",
+               "typeOptions": {
+                  "validValues": [
+                        {"label": "Small", "value": "sm"},
+                        {"label": "Medium", "value": "md"},
+                        {"label": "Large", "value": "lg"},
+                        {"label": "Full", "value": "xl"}
+                  ]
+               },
+               "defaultValue": "xl"
+            },
+
+            
+            {
+               "name": "stretchY",
+               "label": "Estirar verticalmente",
+               "type": "checkbox",
+               "defaultValue": true
+            }
+         ]
+      }
+   ]
+}

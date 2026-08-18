@@ -1,0 +1,22 @@
+{
+   "fieldSets": [
+      {
+         "fields": [
+            {
+               "name": "reverseLayout",
+               "label": "Invertir diseño",
+               "description": "Coloca el panel de texto a la izquierda y la imagen a la derecha",
+               "type": "checkbox",
+               "defaultValue": false
+            },
+            {
+               "name": "contentDropzone",
+               "label": "Dropzone",
+               "description": "Habilita una zona de arrastre en lugar del contenido de texto predeterminado. Esto permite arrastrar y soltar otros fragmentos dentro del banner.",
+               "type": "checkbox",
+               "defaultValue": false
+            }
+         ]
+      }
+   ]
+}

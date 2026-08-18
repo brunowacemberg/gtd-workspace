@@ -1,0 +1,108 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"name": "fontSize",
+					"label": "Font Size",
+					"type": "select",
+					"dataType": "string",
+					"typeOptions": {
+						"validValues": [
+							{ "label": "Automatic", "value": "" },
+							{ "label": "Size 1 — 0.5rem", "value": "gtd-text--size-1" },
+							{ "label": "Size 2 — 0.75rem", "value": "gtd-text--size-2" },
+							{ "label": "Size 3 — 0.875rem", "value": "gtd-text--size-3" },
+							{ "label": "Size 4 — 1rem", "value": "gtd-text--size-4" },
+							{ "label": "Size 5 — 1.25rem", "value": "gtd-text--size-5" },
+							{ "label": "Size 6 — 1.5rem", "value": "gtd-text--size-6" },
+							{ "label": "Size 7 — 1.75rem", "value": "gtd-text--size-7" },
+							{ "label": "Size 8 — 2rem", "value": "gtd-text--size-8" },
+							{ "label": "Size 9 — 2.5rem", "value": "gtd-text--size-9" },
+							{ "label": "Size 10 — 3rem", "value": "gtd-text--size-10" }
+						]
+					},
+					"defaultValue": ""
+				},
+				{
+					"name": "fontWeight",
+					"label": "Font Weight",
+					"type": "select",
+					"dataType": "string",
+					"typeOptions": {
+						"validValues": [
+							{ "label": "Automatic", "value": "" },
+							{ "label": "Bolder (800)", "value": "gtd-text--bolder" },
+							{ "label": "Bold (700)", "value": "gtd-text--bold" },
+							{ "label": "Semibold (600)", "value": "gtd-text--semibold" },
+							{ "label": "Medium (500)", "value": "gtd-text--medium" },
+							{ "label": "Regular (400)", "value": "gtd-text--regular" }
+						]
+					},
+					"defaultValue": ""
+				},
+				{
+					"name": "fontSizeMobile",
+					"label": "Font Size (mobile only)",
+					"type": "select",
+					"dataType": "string",
+					"typeOptions": {
+						"validValues": [
+							{ "label": "-", "value": "" },
+							{ "label": "Size 1 — 0.5rem", "value": "gtd-text--mobile-size-1" },
+							{ "label": "Size 2 — 0.75rem", "value": "gtd-text--mobile-size-2" },
+							{ "label": "Size 3 — 0.875rem", "value": "gtd-text--mobile-size-3" },
+							{ "label": "Size 4 — 1rem", "value": "gtd-text--mobile-size-4" },
+							{ "label": "Size 5 — 1.25rem", "value": "gtd-text--mobile-size-5" },
+							{ "label": "Size 6 — 1.5rem", "value": "gtd-text--mobile-size-6" },
+							{ "label": "Size 7 — 1.75rem", "value": "gtd-text--mobile-size-7" },
+							{ "label": "Size 8 — 2rem", "value": "gtd-text--mobile-size-8" },
+							{ "label": "Size 9 — 2.5rem", "value": "gtd-text--mobile-size-9" },
+							{ "label": "Size 10 — 3rem", "value": "gtd-text--mobile-size-10" }
+						]
+					},
+					"defaultValue": ""
+				},
+				{
+					"name": "fontWeightMobile",
+					"label": "Font Weight (mobile only)",
+					"type": "select",
+					"dataType": "string",
+					"typeOptions": {
+						"validValues": [
+							{ "label": "-", "value": "" },
+							{ "label": "Bolder (800)", "value": "gtd-text--mobile-bolder" },
+							{ "label": "Bold (700)", "value": "gtd-text--mobile-bold" },
+							{ "label": "Semibold (600)", "value": "gtd-text--mobile-semibold" },
+							{ "label": "Medium (500)", "value": "gtd-text--mobile-medium" },
+							{ "label": "Regular (400)", "value": "gtd-text--mobile-regular" }
+						]
+					},
+					"defaultValue": ""
+				},
+				{
+					"name": "textColor",
+					"label": "Color",
+					"description": "Applies a Bootstrap text color utility class.",
+					"type": "select",
+					"dataType": "string",
+					"typeOptions": {
+						"validValues": [
+							{ "label": "Default", "value": "" },
+							{ "label": "Primary", "value": "text-primary" },
+							{ "label": "Secondary", "value": "text-secondary" },
+							{ "label": "Dark", "value": "text-dark" },
+							{ "label": "Muted", "value": "text-muted" },
+							{ "label": "White", "value": "text-white" },
+							{ "label": "Success", "value": "text-success" },
+							{ "label": "Danger", "value": "text-danger" },
+							{ "label": "Warning", "value": "text-warning" },
+							{ "label": "Info", "value": "text-info" }
+						]
+					},
+					"defaultValue": ""
+				}
+			]
+		}
+	]
+}

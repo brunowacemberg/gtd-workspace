@@ -1,0 +1,152 @@
+@keyframes gtd-modal-backdrop-in {
+	from { opacity: 0; }
+	to   { opacity: 1; }
+}
+
+@keyframes gtd-modal-panel-in {
+	from {
+		opacity: 0;
+		transform: translateY(24px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes gtd-modal-backdrop-out {
+	from { opacity: 1; }
+	to   { opacity: 0; }
+}
+
+@keyframes gtd-modal-panel-out {
+	from {
+		opacity: 1;
+		transform: translateY(0);
+	}
+	to {
+		opacity: 0;
+		transform: translateY(24px);
+	}
+}
+
+.gtd-modal {
+	align-items: center;
+	display: none;
+	inset: 0;
+	justify-content: center;
+	padding: 1.5rem;
+	position: fixed;
+	z-index: 1050;
+}
+
+.gtd-modal.is-open {
+	display: flex;
+
+	.gtd-modal__backdrop {
+		animation: gtd-modal-backdrop-in 0.2s ease forwards;
+	}
+
+	.gtd-modal__panel {
+		animation: gtd-modal-panel-in 0.25s ease forwards;
+	}
+}
+
+.gtd-modal.is-closing {
+	display: flex;
+
+	.gtd-modal__backdrop {
+		animation: gtd-modal-backdrop-out 0.2s ease forwards;
+	}
+
+	.gtd-modal__panel {
+		animation: gtd-modal-panel-out 0.2s ease forwards;
+	}
+}
+
+body.gtd-modal-open {
+	overflow: hidden;
+}
+
+.gtd-modal__backdrop {
+	background: rgba(10, 20, 38, 0.62);
+	inset: 0;
+	position: absolute;
+}
+
+.gtd-modal__panel {
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 24px 64px rgba(10, 20, 38, 0.24);
+    max-height: calc(100vh - 3rem);
+    overflow: auto;
+    padding: 2rem;
+    position: relative;
+    width: 100%;
+	max-width: 1080px;
+    z-index: 1;
+
+}
+
+.gtd-modal__close {
+    align-items: center;
+    border: 0;
+    cursor: pointer;
+    display: inline-flex;
+    font-size: 2rem;
+    justify-content: center;
+    line-height: 1;
+    padding: 0;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    width: 56px;
+    height: 56px;
+    color: #fff;
+    background: #375d9d;
+    border-radius: 0 0 0 24px;
+    z-index: 2;
+    opacity: 1;
+}
+
+.gtd-modal__title {
+	color: #214070;
+	font-size: 1.75rem;
+	font-weight: 700;
+	line-height: 1.2;
+	margin: 0 2.5rem 1.5rem 0;
+}
+
+.gtd-modal__body > lfr-drop-zone {
+	display: block;
+	min-height: 120px;
+}
+
+.gtd-modal-toggler--whole-area {
+	cursor: pointer;
+	display: block;
+}
+
+.gtd-modal-toggler--link {
+	color: #214070;
+	cursor: pointer;
+	font-weight: 700;
+	text-decoration: underline;
+}
+
+
+@media (max-width: 575.98px) {
+	.gtd-modal {
+		padding: 1rem;
+	}
+
+	.gtd-modal__panel {
+		max-height: calc(100vh - 2rem);
+		padding: 1.5rem;
+	}
+
+	.gtd-modal__title {
+		font-size: 1.5rem;
+	}
+}
+

@@ -1,7 +1,7 @@
 [#assign altVersionClass = (configuration.altVersion)
                                 ?then("gtd-basic-card--alt-version", "") /]
-[#assign darkModeClass = (configuration.enableDarkMode != null && configuration.enableDarkMode != "no")
-                                ?then((configuration.enableDarkMode == "yes-mobile")?then("gtd-basic-card--dark-mobile", "gtd-basic-card--dark") : "", "") /]
+[#assign darkModeClass = (configuration.enableDarkMode?? && configuration.enableDarkMode != "no")
+                                ?then((configuration.enableDarkMode == "yes-mobile")?then("gtd-basic-card--dark-mobile", "gtd-basic-card--dark"), "") /]
 
 <div class="gtd-basic-card ${altVersionClass} ${darkModeClass}">
 

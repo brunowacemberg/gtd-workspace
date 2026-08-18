@@ -1,0 +1,25 @@
+[#assign hasGap = (configuration.gap?? && configuration.gap) /]
+[#assign stretchY = (configuration.stretchY?? && configuration.stretchY) /]
+[#assign colsN = (configuration.numberOfColumns!"4")?number /]
+
+[#assign sizesMap = {
+	"sm": "3",
+	"md": "4",
+	"lg": "6",
+	"xl": "12"
+} /]
+
+<div class="gtd-custom-grid row ${(hasGap)?then("", "gtd-custom-grid--no-gap")} ${(stretchY)?then("gtd-custom-grid--stretch", "")}">
+	
+	[#list 1..colsN as columnIndex]
+
+		[#assign columnClass = "col-lg-" + sizesMap[configuration.columnSize!"md"] /]
+		[#assign columnMobileClass = "col-" + sizesMap[configuration.columnSizeMobile!"sm"] /]
+
+		<div class="gtd-custom-grid__column ${columnMobileClass} ${columnClass}">
+			<lfr-drop-zone data-lfr-drop-zone-id="column-${columnIndex}"></lfr-drop-zone>
+		</div>
+
+	[/#list]
+
+</div>

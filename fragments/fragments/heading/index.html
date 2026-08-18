@@ -1,0 +1,14 @@
+[#assign tag = configuration.headingTag!"h2" /]
+[#assign fontSizeClass = configuration.fontSize!"" /]
+[#assign fontWeightClass = configuration.fontWeight!"" /]
+[#assign fontSizeMobileClass = configuration.fontSizeMobile!"" /]
+[#assign fontWeightMobileClass = configuration.fontWeightMobile!"" /]
+[#assign textColorClass = configuration.textColor!"" /]
+
+<${tag}
+	class="gtd-heading ${fontSizeClass} ${fontWeightClass} ${fontSizeMobileClass} ${fontWeightMobileClass} ${textColorClass}"
+	data-lfr-editable-id="headingText"
+	data-lfr-editable-type="rich-text"
+>
+	Heading Text
+</${tag}>

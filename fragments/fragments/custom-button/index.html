@@ -1,0 +1,12 @@
+[#assign darkModeClass = (configuration.enableDarkMode)?then("gtd-custom-button--dark", "") /]
+[#assign fullSizeClass = (configuration.fullSize)?then("gtd-custom-button--full", "") /]
+
+<a href="#" class="gtd-custom-button gtd-custom-button--md ${darkModeClass} ${fullSizeClass}" id="gtd-custom-button-instance-${fragmentEntryLinkNamespace}" data-lfr-editable-id="bannerButton" data-lfr-editable-type="link">
+    Ver más
+</a>
+<script>
+    (function() {
+        const el = document.querySelector("body:not(.has-edit-mode-menu) #gtd-custom-button-instance-${fragmentEntryLinkNamespace}");
+        el && (el.innerHTML = "<span>" + el.innerHTML + "</span>");
+    }())
+</script>

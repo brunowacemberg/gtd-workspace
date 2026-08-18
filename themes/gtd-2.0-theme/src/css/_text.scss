@@ -1,0 +1,55 @@
+$gtd-text-sizes: (
+    1:  0.5rem,
+    2:  0.75rem,
+    3:  0.875rem,
+    4:  1rem,
+    5:  1.25rem,
+    6:  1.5rem,
+    7:  1.75rem,
+    8:  2rem,
+    9:  2.5rem,
+    10: 3rem,
+);
+
+$gtd-text-weights: (
+    bolder:  800,
+    bold:    700,
+    semibold:600,
+    medium:  500,
+    regular: 400,
+    normal:  400,
+);
+
+
+.gtd-text {
+
+    // Font sizes — all viewports
+    @each $step, $value in $gtd-text-sizes {
+        &--size-#{$step} { font-size: $value; p { font-size: inherit; color: inherit; }}
+    }
+
+    // Font sizes — mobile only (max-width: 991px)
+    @each $step, $value in $gtd-text-sizes {
+        &--mobile-size-#{$step} {
+            @media (max-width: 991px) { font-size: $value; p { font-size: inherit; color: inherit; } }
+        }
+    }
+
+    // Font weights — all viewports
+    @each $name, $value in $gtd-text-weights {
+        &--#{$name} { font-weight: $value; p { font-weight: inherit; color: inherit;} }
+    }
+
+    // Font weights — mobile only (max-width: 991px)
+    @each $name, $value in $gtd-text-weights {
+        &--mobile-#{$name} {
+            @media (max-width: 991px) { font-weight: $value; p { font-weight: inherit; color: inherit; } }
+        }
+    }
+
+    &--italic    { font-style: italic; }
+    &--underline { text-decoration: underline; }
+
+}
+
+

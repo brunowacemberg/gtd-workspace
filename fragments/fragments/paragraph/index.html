@@ -1,0 +1,13 @@
+[#assign fontSizeClass = configuration.fontSize!"" /]
+[#assign fontWeightClass = configuration.fontWeight!"" /]
+[#assign fontSizeMobileClass = configuration.fontSizeMobile!"" /]
+[#assign fontWeightMobileClass = configuration.fontWeightMobile!"" /]
+[#assign textColorClass = configuration.textColor!"" /]
+
+<div
+	class="gtd-paragraph ${fontSizeClass} ${fontWeightClass} ${fontSizeMobileClass} ${fontWeightMobileClass} ${textColorClass}"
+	data-lfr-editable-id="paragraphText"
+	data-lfr-editable-type="rich-text"
+>
+	<p>Your paragraph text goes here.</p>
+</div>

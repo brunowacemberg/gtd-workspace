@@ -1,0 +1,61 @@
+{
+   "fieldSets": [
+      {
+         "fields": [
+            {
+               "name": "modalId",
+               "label": "ID único",
+               "description": "Usa el mismo valor para ambos modos del modal, para que el accionador y el contenido del modal se comuniquen.",
+               "type": "text",
+               "defaultValue": "gtd-modal"
+            },
+            {
+               "name": "mode",
+               "label": "Modo",
+               "type": "select",
+               "dataType": "string",
+               "typeOptions": {
+                  "validValues": [
+                     {
+                        "label": "Accionador",
+                        "value": "toggler"
+                     },
+                     {
+                        "label": "Contenido",
+                        "value": "content"
+                     }
+                  ]
+               },
+               "defaultValue": "toggler"
+            },
+            {
+               "name": "togglerMode",
+               "label": "Modo de accionador",
+               "type": "select",
+               "dataType": "string",
+               "typeOptions": {
+                  "validValues": [
+              
+                     {
+                        "label": "Dropzone",
+                        "value": "whole-area"
+                     },
+                     {
+                        "label": "Enlace",
+                        "value": "link"
+                     }
+                  ]
+               },
+               "defaultValue": "link"
+            },
+            {
+               "name": "hideTitle",
+               "label": "Ocultar título",
+               "description": "Solo se aplica al modo de contenido del modal.",
+               "type": "checkbox",
+               "defaultValue": false
+            }
+         ]
+      }
+   ]
+}
